@@ -9,6 +9,7 @@
 * **Map Reduce with Hadoop** [Using the general Map-Reduce algorithm with Hadoop](http://www.tutorialspoint.com/hadoop/hadoop_mapreduce.htm)
 * **The AI Revolution - The Road to Artificial Intelligence** [Wait but why? post](http://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html) on how AI is coming and will come fast once it does. Very long read, but very good.
 * **The AI Behind Watson** [AAAI Magazine](http://www.aaai.org/Magazine/Watson/watson.php) on development of IBM watson AI
+* **Git Workflows** An introduction to the [four main workflows for git](https://www.atlassian.com/git/tutorials/comparing-workflows/)
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
