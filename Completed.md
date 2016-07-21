@@ -14,6 +14,9 @@
 * **2016-06-10 -- AI with Neural Networks** [Doing machine learning with neural networks](http://www.tutorialspoint.com/artificial_intelligence/artificial_intelligence_neural_networks.htm)
 * **2016-06-17 -- ROI for Automated Testing** [informit](http://www.informit.com/articles/article.aspx?p=1332758&seqNum=1)
 * **2016-06-24 -- Test Driven Development** [The authoritative introduction](http://agiledata.org/essays/tdd.html) to test driven development.
+* **2016-07-15 - Git Workflows** An introduction to the [four main workflows for git](https://www.atlassian.com/git/tutorials/comparing-workflows/)
+
+
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
    * A good read for people who already have a background in unit-testing.
