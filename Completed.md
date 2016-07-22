@@ -15,6 +15,7 @@
 * **2016-06-17 -- ROI for Automated Testing** [informit](http://www.informit.com/articles/article.aspx?p=1332758&seqNum=1)
 * **2016-06-24 -- Test Driven Development** [The authoritative introduction](http://agiledata.org/essays/tdd.html) to test driven development.
 * **2016-07-15 - Git Workflows** An introduction to the [four main workflows for git](https://www.atlassian.com/git/tutorials/comparing-workflows/)
+* **2016-07-22 - Public Key Cryptography** - Red Hat has a good [overview](https://access.redhat.com/documentation/en-US/Red_Hat_Certificate_System/8.1/html/Deploy_and_Install_Guide/Introduction_to_Public_Key_Cryptography.html) of how public key crypto is used to secure computers and data. This recommended reading is Chapter 1, which is spread across multiple pages (skim/skip the 1.3.4.X certificate contents).
 
 
 # Books
