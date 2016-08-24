@@ -5,6 +5,7 @@
 * **Short AJAX Explanations** [Part1](http://www.codeproject.com/Articles/14142/AJAX-Explained), [Part2](http://www.webdesignerdepot.com/2008/11/how-ajax-works/)
 * **The AI Revolution - The Road to Artificial Intelligence** [Wait but why? post](http://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html) on how AI is coming and will come fast once it does. Very long read, but very good.
 * **Recap of the Def Con AI Capture the Flag** [Wired article](http://www.wired.com/2016/08/security-bots-show-hacking-isnt-just-humans/) about this year's DARPA sponsored Grand Challange, were several AI systems tried to hack each other and find/patch flaws they had never seen before.
+* **The Elegance of Deflate** [History of compression](http://www.codersnotes.com/notes/elegance-of-deflate/) going back to LZ compression and the addition of deflate.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
