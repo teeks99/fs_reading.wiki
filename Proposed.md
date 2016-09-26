@@ -7,6 +7,7 @@
 * **Recap of the Def Con AI Capture the Flag** [Wired article](http://www.wired.com/2016/08/security-bots-show-hacking-isnt-just-humans/) about this year's DARPA sponsored Grand Challange, were several AI systems tried to hack each other and find/patch flaws they had never seen before.
 * **The Elegance of Deflate** [History of compression](http://www.codersnotes.com/notes/elegance-of-deflate/) going back to LZ compression and the addition of deflate.
 * **Pacing software development** [Speed in Software Development](https://www.targetprocess.com/articles/speed-in-software-development/) goes into when is a good time to pressure a team into working long hours vs. a better balance and what (many!) factors go into the speed development happens at.
+* **Technical Debt** Article from the [Coding Horror blog](https://blog.codinghorror.com/paying-down-your-technical-debt/) and links to two articles it references from [Martin Fowler](http://martinfowler.com/bliki/TechnicalDebt.html) and [Steve McConnell](https://web.archive.org/web/20080119115611/http:/blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx)
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
