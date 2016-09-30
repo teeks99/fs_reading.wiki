@@ -1,14 +1,10 @@
 # Articles
 * **Software Defined Networking** - [This introduction](https://www.citrix.com/content/dam/citrix/en_us/documents/oth/sdn-101-an-introduction-to-software-defined-networking.pdf) from Citrix talks about how to create virtual IP networks that run on top of real networks.
-* **OpenStack** - High level overview of [OpenStack](https://opensource.com/resources/what-is-openstack)
 * **Fuzz Testing** - From a security point of view [IBM developerworks](https://www.ibm.com/developerworks/library/j-fuzztest/)
 * **Short AJAX Explanations** [Part1](http://www.codeproject.com/Articles/14142/AJAX-Explained), [Part2](http://www.webdesignerdepot.com/2008/11/how-ajax-works/)
-* **The AI Revolution - The Road to Artificial Intelligence** [Wait but why? post](http://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html) on how AI is coming and will come fast once it does. Very long read, but very good.
-* **Recap of the Def Con AI Capture the Flag** [Wired article](http://www.wired.com/2016/08/security-bots-show-hacking-isnt-just-humans/) about this year's DARPA sponsored Grand Challange, were several AI systems tried to hack each other and find/patch flaws they had never seen before.
 * **The Elegance of Deflate** [History of compression](http://www.codersnotes.com/notes/elegance-of-deflate/) going back to LZ compression and the addition of deflate.
 * **Pacing software development** [Speed in Software Development](https://www.targetprocess.com/articles/speed-in-software-development/) goes into when is a good time to pressure a team into working long hours vs. a better balance and what (many!) factors go into the speed development happens at.
 * **Technical Debt** Article from the [Coding Horror blog](https://blog.codinghorror.com/paying-down-your-technical-debt/) and links to two articles it references from [Martin Fowler](http://martinfowler.com/bliki/TechnicalDebt.html) and [Steve McConnell](https://web.archive.org/web/20080119115611/http:/blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx)
-* **Blockchains** How does Bitcoin's [blockchain](https://medium.com/@micheledaliessi/how-does-the-blockchain-work-98c8cd01d2ae#.fxglq5fgb) work?
 * **C++ 11 Threadding** [Multi-threadded Programming: C++ 11](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
 
 # Books
