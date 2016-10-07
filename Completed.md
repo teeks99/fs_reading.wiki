@@ -20,6 +20,7 @@
 * **2016-09-09 (two weeks) - C++ Unit Tests with Boost** - [Part 1](https://legalizeadulthood.wordpress.com/2009/07/04/c-unit-tests-with-boost-test-part-1/), [Part 2](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-2/), [Part 3](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-3/), [Part 4](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-4/), [Part 5](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-5/)
 * **2016-09-16 Map Reduce with Hadoop** [Using the general Map-Reduce algorithm with Hadoop](http://www.tutorialspoint.com/hadoop/hadoop_mapreduce.htm)
 * **2016-09-23 The AI Behind Watson** [AAAI Magazine](http://www.aaai.org/Magazine/Watson/watson.php) on development of IBM watson AI
+* **2016-10-07 -- Blockchains** How does Bitcoin's [blockchain](https://medium.com/@micheledaliessi/how-does-the-blockchain-work-98c8cd01d2ae#.fxglq5fgb) work?
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
