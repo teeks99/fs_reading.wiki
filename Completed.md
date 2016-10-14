@@ -21,6 +21,7 @@
 * **2016-09-16 Map Reduce with Hadoop** [Using the general Map-Reduce algorithm with Hadoop](http://www.tutorialspoint.com/hadoop/hadoop_mapreduce.htm)
 * **2016-09-23 The AI Behind Watson** [AAAI Magazine](http://www.aaai.org/Magazine/Watson/watson.php) on development of IBM watson AI
 * **2016-10-07 -- Blockchains** How does Bitcoin's [blockchain](https://medium.com/@micheledaliessi/how-does-the-blockchain-work-98c8cd01d2ae#.fxglq5fgb) work?
+* **2016-10-14 -- Recap of the Def Con AI Capture the Flag** [Wired article](http://www.wired.com/2016/08/security-bots-show-hacking-isnt-just-humans/) about this year's DARPA sponsored Grand Challange, were several AI systems tried to hack each other and find/patch flaws they had never seen before.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
