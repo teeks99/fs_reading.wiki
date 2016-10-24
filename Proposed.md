@@ -7,6 +7,7 @@
 * **Technical Debt** Article from the [Coding Horror blog](https://blog.codinghorror.com/paying-down-your-technical-debt/) and links to two articles it references from [Martin Fowler](http://martinfowler.com/bliki/TechnicalDebt.html) and [Steve McConnell](https://web.archive.org/web/20080119115611/http:/blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx)
 * **C++ 11 Threadding** [Multi-threadded Programming: C++ 11](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
 * **Writing perfect software with formal specifications** [A look](https://www.quantamagazine.org/20160920-formal-verification-creates-hacker-proof-code/) at scientists that are developing tools to make software programs (including a drone MC) mathematically, provably secure.
+* **How the OPM got Hacked** A [detailed Wired expose](https://www.wired.com/2016/10/inside-cyberattack-shocked-us-government/) on how the OPM hack happened and how the response was handled. 
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
