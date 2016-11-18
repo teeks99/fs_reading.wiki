@@ -1,5 +1,5 @@
 # Articles
-* **S.O.L.I.D. The First 5 of Object Oriented Design** [This article](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design) provides an overview of the fundamentals of OO design.  (May be beating a dead horse considering our extensive reading about TDD, but might be worth refreshing).
+* **S.O.L.I.D.: The First 5 of Object Oriented Design** [This article](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design) provides an overview of the fundamentals of OO design.  (May be beating a dead horse considering our extensive reading about TDD, but might be worth refreshing).
 * **Software Defined Networking** - [This introduction](https://www.citrix.com/content/dam/citrix/en_us/documents/oth/sdn-101-an-introduction-to-software-defined-networking.pdf) from Citrix talks about how to create virtual IP networks that run on top of real networks.
 * **Fuzz Testing** - From a security point of view [IBM developerworks](https://www.ibm.com/developerworks/library/j-fuzztest/)
 * **Short AJAX Explanations** [Part1](http://www.codeproject.com/Articles/14142/AJAX-Explained), [Part2](http://www.webdesignerdepot.com/2008/11/how-ajax-works/)
