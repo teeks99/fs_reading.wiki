@@ -6,6 +6,7 @@
 * **Technical Debt** Article from the [Coding Horror blog](https://blog.codinghorror.com/paying-down-your-technical-debt/) and links to two articles it references from [Martin Fowler](http://martinfowler.com/bliki/TechnicalDebt.html) and [Steve McConnell](https://web.archive.org/web/20080119115611/http:/blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx)
 * **C++ 11 Threadding** [Multi-threadded Programming: C++ 11](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
 * **Writing perfect software with formal specifications** [A look](https://www.quantamagazine.org/20160920-formal-verification-creates-hacker-proof-code/) at scientists that are developing tools to make software programs (including a drone MC) mathematically, provably secure.
+* **Deciphering the Suxtnet worm** A good [Ars Technica article](http://arstechnica.com/tech-policy/2011/07/how-digital-detectives-deciphered-stuxnet-the-most-menacing-malware-in-history/) explaining how the malware that infected Iran's enrichment plant was discovered and analyzed.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
