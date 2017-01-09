@@ -27,6 +27,7 @@
 * **2016-12-02 -- S.O.L.I.D.: The First 5 of Object Oriented Design** [This article](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design) provides an overview of the fundamentals of OO design.  (May be beating a dead horse considering our extensive reading about TDD, but might be worth refreshing).
 * **2016-12-09 -- How the OPM got Hacked** A [detailed Wired expose](https://www.wired.com/2016/10/inside-cyberattack-shocked-us-government/) on how the OPM hack happened and how the response was handled. 
 * **2016-12-16 -- The Elegance of Deflate** [History of compression](http://www.codersnotes.com/notes/elegance-of-deflate/) going back to LZ compression and the addition of deflate.
+* **2017-01-06 -- Writing perfect software with formal specifications** [A look](https://www.quantamagazine.org/20160920-formal-verification-creates-hacker-proof-code/) at scientists that are developing tools to make software programs (including a drone MC) mathematically, provably secure.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
