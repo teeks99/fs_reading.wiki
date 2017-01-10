@@ -5,7 +5,7 @@ This is the page for the FS Reading Group to collaborate on what we're doing.
 Anyone in FS is free to edit the site, unfortunately you need to create an account. Once you have it, e-mail Tom Kent and he'll add you as a user that can make edits.
 
 ##Current
-* **2017-01-13 -- Deciphering the Suxtnet worm** A good [Ars Technica article](http://arstechnica.com/tech-policy/2011/07/how-digital-detectives-deciphered-stuxnet-the-most-menacing-malware-in-history/) explaining how the malware that infected Iran's enrichment plant was discovered and analyzed.
+* **2017-01-13 -- Deciphering the Stuxnet worm** A good [Ars Technica article](http://arstechnica.com/tech-policy/2011/07/how-digital-detectives-deciphered-stuxnet-the-most-menacing-malware-in-history/) explaining how the malware that infected Iran's enrichment plant was discovered and analyzed.
 
 ##Upcoming
 
