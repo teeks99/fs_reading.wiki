@@ -29,6 +29,7 @@
 * **2016-12-16 -- The Elegance of Deflate** [History of compression](http://www.codersnotes.com/notes/elegance-of-deflate/) going back to LZ compression and the addition of deflate.
 * **2017-01-06 -- Writing perfect software with formal specifications** [A look](https://www.quantamagazine.org/20160920-formal-verification-creates-hacker-proof-code/) at scientists that are developing tools to make software programs (including a drone MC) mathematically, provably secure.
 * **2017-01-13 -- Deciphering the Stuxnet worm** A good [Ars Technica article](http://arstechnica.com/tech-policy/2011/07/how-digital-detectives-deciphered-stuxnet-the-most-menacing-malware-in-history/) explaining how the malware that infected Iran's enrichment plant was discovered and analyzed.
+* **2017-02-03 -- Pacing software development** [Speed in Software Development](https://www.targetprocess.com/articles/speed-in-software-development/) goes into when is a good time to pressure a team into working long hours vs. a better balance and what (many!) factors go into the speed development happens at.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
