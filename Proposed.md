@@ -1,5 +1,4 @@
 # Articles
-* **Software Defined Networking** - [This introduction](https://www.citrix.com/content/dam/citrix/en_us/documents/oth/sdn-101-an-introduction-to-software-defined-networking.pdf) from Citrix talks about how to create virtual IP networks that run on top of real networks.
 * **Fuzz Testing** - From a security point of view [IBM developerworks](https://www.ibm.com/developerworks/library/j-fuzztest/)
 * **Short AJAX Explanations** [Part1](http://www.codeproject.com/Articles/14142/AJAX-Explained), [Part2](http://www.webdesignerdepot.com/2008/11/how-ajax-works/)
 * **C++ 11 Threading** [Multi-threaded Programming: C++ 11](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
