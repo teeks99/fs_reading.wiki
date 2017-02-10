@@ -5,7 +5,7 @@ This is the page for the FS Reading Group to collaborate on what we're doing.
 Anyone in FS is free to edit the site, unfortunately you need to create an account. Once you have it, e-mail Tom Kent and he'll add you as a user that can make edits.
 
 ##Current
-* **2017-02-10 -- Technical Debt** Article from the [Coding Horror blog](https://blog.codinghorror.com/paying-down-your-technical-debt/) and links to two articles it references from [Martin Fowler](http://martinfowler.com/bliki/TechnicalDebt.html) and [Steve McConnell](https://web.archive.org/web/20080119115611/http:/blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx)
+* **2016-02-17 -- Software Defined Networking** - [This introduction](https://www.citrix.com/content/dam/citrix/en_us/documents/oth/sdn-101-an-introduction-to-software-defined-networking.pdf) from Citrix talks about how to create virtual IP networks that run on top of real networks.
 
 ##Upcoming
 
