@@ -3,6 +3,7 @@
 * **Short AJAX Explanations** [Part1](http://www.codeproject.com/Articles/14142/AJAX-Explained), [Part2](http://www.webdesignerdepot.com/2008/11/how-ajax-works/)
 * **C++ 11 Threading** [Multi-threaded Programming: C++ 11](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
 * **Video Encoding** - [Overview of the VP9 Codec](https://blogs.gnome.org/rbultje/2016/12/13/overview-of-the-vp9-video-codec/) is about how video is stored and compressed with the top-of-the-line VP9 codec. This gets a bit advanced and complex, but there are also some good bits in here.
+* **Continuous Integration Solutions** - [A Comparison](http://djangostars.com/blog/continuous-integration-circleci-vs-travisci-vs-jenkins/) of CircleCI, TravisCI, and Jenkins. 
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
