@@ -1,5 +1,5 @@
 # Articles
-* (Help, I'm empty!)
+* **Understanding C++11 R-value References** - [Perfect Forwarding in C++11](https://agop.me/post/perfect-forwarding-cpp-11.html) has a good walkthrough of r-value references and how to correctly pass data structures into functions in C++ 11.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
