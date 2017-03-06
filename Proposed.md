@@ -1,6 +1,7 @@
 # Articles
 * **Understanding C++11 R-value References** - [Perfect Forwarding in C++11](https://agop.me/post/perfect-forwarding-cpp-11.html) has a good walkthrough of r-value references and how to correctly pass data structures into functions in C++ 11.
 * **Hackers taking over cars** - [Wired article](https://www.wired.com/2015/07/hackers-remotely-kill-jeep-highway/) about two hackers who broke into a Jeep remotely while it was being driven.
+* **C++11 Range-Based For** - [Dr. Dobbs article](http://www.drdobbs.com/cpp/auto-types-and-range-based-for-statement/232900460) about using auto types and the new for() syntax for iteratable elements.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
