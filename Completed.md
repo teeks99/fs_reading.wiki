@@ -33,6 +33,7 @@
 * **2017-02-10 -- Technical Debt** Article from the [Coding Horror blog](https://blog.codinghorror.com/paying-down-your-technical-debt/) and links to two articles it references from [Martin Fowler](http://martinfowler.com/bliki/TechnicalDebt.html) and [Steve McConnell](https://web.archive.org/web/20080119115611/http:/blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx)
 * **2017-02-24 -- Software Defined Networking** - [This introduction](https://www.citrix.com/content/dam/citrix/en_us/documents/oth/sdn-101-an-introduction-to-software-defined-networking.pdf) from Citrix talks about how to create virtual IP networks that run on top of real networks. This [Info World article](http://www.infoworld.com/article/2606200/networking/111753-Software-defined-networking-explained.html) gives some more concrete examples of how SDNs interact with virtualization.
 * **2017-03-03 -- Fuzz Testing** - From a security point of view [IBM developerworks](https://www.ibm.com/developerworks/library/j-fuzztest/)
+* **2017-03-10 -- Short AJAX Explanations** [Part1](http://www.codeproject.com/Articles/14142/AJAX-Explained), [Part2](http://www.webdesignerdepot.com/2008/11/how-ajax-works/)
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
