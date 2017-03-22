@@ -4,7 +4,7 @@ This is the page for the FS Reading Group to collaborate on what we're doing.
 
 Anyone in FS is free to edit the site, unfortunately you need to create an account. Once you have it, e-mail Tom Kent and he'll add you as a user that can make edits.
 
-##Current
+## Current
 **2017-03-17 -- C++ 11 Threading** [Multi-threaded Programming: C++ 11](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
 
 ##Upcoming
