@@ -11,7 +11,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 * **2017-03-31 -- Continuous Integration Solutions** - [A Comparison](http://djangostars.com/blog/continuous-integration-circleci-vs-travisci-vs-jenkins/) of CircleCI, TravisCI, and Jenkins. 
 
 
-##Other
+## Other
 [[Proposed]] books and articles
 
 [[Completed]] books and articles
