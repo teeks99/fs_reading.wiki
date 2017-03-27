@@ -5,6 +5,7 @@
 * **Series on Web Assembly** - Six part article about the new web assembly standard, and how javascript fits with compilers, intermediate code, assembly and machine code. [1](https://hacks.mozilla.org/2017/02/a-cartoon-intro-to-webassembly/) [2](https://hacks.mozilla.org/2017/02/a-crash-course-in-just-in-time-jit-compilers/) [3](https://hacks.mozilla.org/2017/02/a-crash-course-in-assembly/) [4](https://hacks.mozilla.org/2017/02/creating-and-working-with-webassembly-modules/) [5](https://hacks.mozilla.org/2017/02/what-makes-webassembly-fast/) [6](https://hacks.mozilla.org/?p=30522)
 * **C++11 Method Qualifiers** - Using [override, final, default and delete](https://www.go4expert.com/articles/cpp-11-qualifiers-functions-override-t34578/) keywords on functions to control when then exist.
 * **Stack Overflow Developer Survey** - The [2017 developer survey](https://stackoverflow.com/insights/survey/2017/) by stack overflow that outlines the trends that developers are experiencing.
+* **Introduction to Continuous Integration** [Martin Fowler’s Article]( https://martinfowler.com/articles/continuousIntegration.html) that started the CI revolution.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
