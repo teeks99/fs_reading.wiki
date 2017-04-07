@@ -36,7 +36,7 @@
 * **2017-03-10 -- Short AJAX Explanations** [Part1](http://www.codeproject.com/Articles/14142/AJAX-Explained), [Part2](http://www.webdesignerdepot.com/2008/11/how-ajax-works/)
 * **2017-03-17 -- C++ 11 Threading** [Multi-threaded Programming: C++ 11](http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php)
 * **2017-03-24 -- Video Encoding** - [Overview of the VP9 Codec](https://blogs.gnome.org/rbultje/2016/12/13/overview-of-the-vp9-video-codec/) is about how video is stored and compressed with the top-of-the-line VP9 codec. This gets a bit advanced and complex, but there are also some good bits in here.
-
+* **2017-04-07 -- Introduction to Continuous Integration** - [Martin Fowler’s Article]( https://martinfowler.com/articles/continuousIntegration.html) that started the CI revolution.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
