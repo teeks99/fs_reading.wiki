@@ -5,6 +5,7 @@
 * **Series on Web Assembly** - Six part article about the new web assembly standard, and how javascript fits with compilers, intermediate code, assembly and machine code. [1](https://hacks.mozilla.org/2017/02/a-cartoon-intro-to-webassembly/) [2](https://hacks.mozilla.org/2017/02/a-crash-course-in-just-in-time-jit-compilers/) [3](https://hacks.mozilla.org/2017/02/a-crash-course-in-assembly/) [4](https://hacks.mozilla.org/2017/02/creating-and-working-with-webassembly-modules/) [5](https://hacks.mozilla.org/2017/02/what-makes-webassembly-fast/) [6](https://hacks.mozilla.org/?p=30522)
 * **C++11 Method Qualifiers** - Using [override, final, default and delete](https://www.go4expert.com/articles/cpp-11-qualifiers-functions-override-t34578/) keywords on functions to control when then exist.
 * **Open source in Aerospace** - Ball Aerospace [opened up](https://www.wired.com/2017/04/aerospace-coder-drags-stodgy-industry-toward-open-source/) one of their spacecraft algorithms, but it was a fight to get there.
+* **Giving Better Code Reviews** - [A developers take](https://medium.com/@mrjoelkemp/giving-better-code-reviews-16109e0fdd36) on what makes a good code review.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
