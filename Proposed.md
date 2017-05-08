@@ -6,6 +6,7 @@
 * **C++11 Method Qualifiers** - Using [override, final, default and delete](https://www.go4expert.com/articles/cpp-11-qualifiers-functions-override-t34578/) keywords on functions to control when then exist.
 * **Open source in Aerospace** - Ball Aerospace [opened up](https://www.wired.com/2017/04/aerospace-coder-drags-stodgy-industry-toward-open-source/) one of their spacecraft algorithms, but it was a fight to get there.
 * **Giving Better Code Reviews** - [A developers take](https://medium.com/@mrjoelkemp/giving-better-code-reviews-16109e0fdd36) on what makes a good code review.
+* **Chromium Embedded Framework** - [What should developers consider](http://coherent-labs.com/blog/what-developers-should-consider-when-using-chromium-embedded-framework-cef-in-their-games/) when using Chromium Embedded Framework (CEF) in their games?
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
