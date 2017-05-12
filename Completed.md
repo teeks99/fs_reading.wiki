@@ -39,6 +39,7 @@
 * **2017-04-07 -- Introduction to Continuous Integration** - [Martin Fowler’s Article]( https://martinfowler.com/articles/continuousIntegration.html) that started the CI revolution.
 * **2017-04-14 -- Continuous Integration Solutions** - [A Comparison](http://djangostars.com/blog/continuous-integration-circleci-vs-travisci-vs-jenkins/) of CircleCI, TravisCI, and Jenkins. 
 * **2017-04-21 -- Stack Overflow Developer Survey** - The [2017 developer survey](https://stackoverflow.com/insights/survey/2017/) by stack overflow that outlines the trends that developers are experiencing.
+* **2017-05-12 Putting CI in practice** - More down-to-earth [practices for getting CI working](http://www.javaworld.com/article/2077731/build-ci-sdlc/introducing-continuous-integration.html).
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
