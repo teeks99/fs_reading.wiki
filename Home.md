@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 * **2017-05-19 Chromium Embedded Framework** - What should developers consider when using [Chromium Embedded Framework (CEF)](http://coherent-labs.com/blog/what-developers-should-consider-when-using-chromium-embedded-framework-cef-in-their-games/) in their games?
-* **2017-05-26 Microservices Architecture** - [What is](https://smartbear.com/learn/api-design/what-are-microservices/) Microservices Architecture?
+* **2017-05-26 Microservices Architecture** - What is [Microservices Architecture](https://smartbear.com/learn/api-design/what-are-microservices/)?
 
 ## Upcoming
 
