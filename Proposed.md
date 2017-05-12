@@ -8,7 +8,7 @@
 * **Giving Better Code Reviews** - [A developers take](https://medium.com/@mrjoelkemp/giving-better-code-reviews-16109e0fdd36) on what makes a good code review.
 * **Chromium Embedded Framework** - [What should developers consider](http://coherent-labs.com/blog/what-developers-should-consider-when-using-chromium-embedded-framework-cef-in-their-games/) when using Chromium Embedded Framework (CEF) in their games?
 * **Microservices Architecture** - [What is](https://smartbear.com/learn/api-design/what-are-microservices/) Microservices Architecture?
-* **How DNS Works In Six Steps** [Verisign's](https://www.verisign.com/en_US/website-presence/online/how-dns-works/index.xhtml) description of how DNS works with fun graphics.
+* **How DNS Works In Six Steps** - [Verisign's](https://www.verisign.com/en_US/website-presence/online/how-dns-works/index.xhtml) description of how DNS works with fun graphics.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
