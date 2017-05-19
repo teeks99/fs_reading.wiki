@@ -12,7 +12,7 @@
 * **Radical Candor** - [Radical Candor](http://firstround.com/review/radical-candor-the-surprising-secret-to-being-a-good-boss/) The Surprising Secret to Being a Good Boss
 * **WebSockets** - About [HTML5 WebSocket](https://www.websocket.org/aboutwebsocket.html)
 * **Ember.js** - What is [Ember](https://guides.emberjs.com/v2.13.0/)?
-* **Multi-Process Architecture** [Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
+* **Multi-Process Architecture** - [Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
