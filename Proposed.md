@@ -7,7 +7,6 @@
 * **Open source in Aerospace** - Ball Aerospace [opened up](https://www.wired.com/2017/04/aerospace-coder-drags-stodgy-industry-toward-open-source/) one of their spacecraft algorithms, but it was a fight to get there.
 * **Giving Better Code Reviews** - [A developers take](https://medium.com/@mrjoelkemp/giving-better-code-reviews-16109e0fdd36) on what makes a good code review.
 * **Chromium Embedded Framework** - [What should developers consider](http://coherent-labs.com/blog/what-developers-should-consider-when-using-chromium-embedded-framework-cef-in-their-games/) when using Chromium Embedded Framework (CEF) in their games?
-* **Microservices Architecture** - [What is](https://smartbear.com/learn/api-design/what-are-microservices/) Microservices Architecture?
 * **How DNS Works In Six Steps** - [Verisign's](https://www.verisign.com/en_US/website-presence/online/how-dns-works/index.xhtml) description of how DNS works with fun graphics.
 * **Radical Candor** - [Radical Candor](http://firstround.com/review/radical-candor-the-surprising-secret-to-being-a-good-boss/) The Surprising Secret to Being a Good Boss
 * **WebSockets** - About [HTML5 WebSocket](https://www.websocket.org/aboutwebsocket.html)
