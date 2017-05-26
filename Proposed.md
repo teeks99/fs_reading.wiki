@@ -15,7 +15,7 @@
 * **Multi-Process Architecture** - [Chrome's Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
 * **C++ Reflection** - [An Introduction to Reflection in C++](http://jackieokay.com/2017/04/13/reflection1.html) talks about where reflection (getting type information back to the program) stands and where it is going.
 * **SOAP and REST** - Understanding [SOAP and REST](https://blog.smartbear.com/apis/understanding-soap-and-rest-basics/#_ga=2.143635957.1176196297.1495812914-1361981530.1494261693) Basics And Differences
-* **Create Microservices** - How to [Create](https://smartbear.com/learn/api-design/how-to-create-a-microservices-setup/) A Microservice
+* **Create Microservices** - How to [Create a Microservice](https://smartbear.com/learn/api-design/how-to-create-a-microservices-setup/)
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
