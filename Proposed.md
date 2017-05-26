@@ -12,7 +12,7 @@
 * **Radical Candor** - [Radical Candor](http://firstround.com/review/radical-candor-the-surprising-secret-to-being-a-good-boss/) The Surprising Secret to Being a Good Boss
 * **WebSockets** - About [HTML5 WebSocket](https://www.websocket.org/aboutwebsocket.html)
 * **Ember.js** - What is [Ember](https://guides.emberjs.com/v2.13.0/)?
-* **Multi-Process Architecture** - [Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
+* **Multi-Process Architecture** - [Chrome's Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
 * **C++ Reflection** - [An Introduction to Reflection in C++](http://jackieokay.com/2017/04/13/reflection1.html) talks about where reflection (getting type information back to the program) stands and where it is going.
 
 # Books
