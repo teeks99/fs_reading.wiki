@@ -42,6 +42,7 @@
 * **2017-05-12 Putting CI in practice** - More down-to-earth [practices for getting CI working](http://www.javaworld.com/article/2077731/build-ci-sdlc/introducing-continuous-integration.html).
 * **2017-05-19 Chromium Embedded Framework** - What should developers consider when using [Chromium Embedded Framework (CEF)](http://coherent-labs.com/blog/what-developers-should-consider-when-using-chromium-embedded-framework-cef-in-their-games/) in their games?
 * **2017-05-26 Microservices Architecture** - What is [Microservices Architecture](https://smartbear.com/learn/api-design/what-are-microservices/)?
+* **2017-06-02 -- SOAP and REST** - Understanding [SOAP and REST](https://blog.smartbear.com/apis/understanding-soap-and-rest-basics/#_ga=2.143635957.1176196297.1495812914-1361981530.1494261693) Basics And Differences OR Representational State Transfer [(REST)](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
