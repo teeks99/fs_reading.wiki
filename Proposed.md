@@ -1,10 +1,7 @@
 # Articles
 * **Understanding C++11 R-value References** - [Perfect Forwarding in C++11](https://agop.me/post/perfect-forwarding-cpp-11.html) has a good walkthrough of r-value references and how to correctly pass data structures into functions in C++ 11.
-* **Hackers taking over cars** - [Wired article](https://www.wired.com/2015/07/hackers-remotely-kill-jeep-highway/) about two hackers who broke into a Jeep remotely while it was being driven.
-* **C++11 Range-Based For** - [Dr. Dobbs article](http://www.drdobbs.com/cpp/auto-types-and-range-based-for-statement/232900460) about using auto types and the new for() syntax for iteratable elements.
 * **C++11 Method Qualifiers** - Using [override, final, default and delete](https://www.go4expert.com/articles/cpp-11-qualifiers-functions-override-t34578/) keywords on functions to control when then exist.
 * **Open source in Aerospace** - Ball Aerospace [opened up](https://www.wired.com/2017/04/aerospace-coder-drags-stodgy-industry-toward-open-source/) one of their spacecraft algorithms, but it was a fight to get there.
-* **Giving Better Code Reviews** - [A developers take](https://medium.com/@mrjoelkemp/giving-better-code-reviews-16109e0fdd36) on what makes a good code review.
 * **How DNS Works In Six Steps** - [Verisign's](https://www.verisign.com/en_US/website-presence/online/how-dns-works/index.xhtml) description of how DNS works with fun graphics.
 * **Radical Candor** - [Radical Candor](http://firstround.com/review/radical-candor-the-surprising-secret-to-being-a-good-boss/) The Surprising Secret to Being a Good Boss
 * **Ember.js** - What is [Ember](https://guides.emberjs.com/v2.13.0/)?
