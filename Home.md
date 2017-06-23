@@ -5,10 +5,11 @@ This is the page for the FS Reading Group to collaborate on what we're doing.
 Anyone in FS is free to edit the site, unfortunately you need to create an account. Once you have it, e-mail Tom Kent and he'll add you as a user that can make edits.
 
 ## Current
-* **2017-06-16 -- Series on Web Assembly** - Six part article about the new web assembly standard, and how javascript fits with compilers, intermediate code, assembly and machine code. [1](https://hacks.mozilla.org/2017/02/a-cartoon-intro-to-webassembly/) [2](https://hacks.mozilla.org/2017/02/a-crash-course-in-just-in-time-jit-compilers/) [3](https://hacks.mozilla.org/2017/02/a-crash-course-in-assembly/) [4](https://hacks.mozilla.org/2017/02/creating-and-working-with-webassembly-modules/) [5](https://hacks.mozilla.org/2017/02/what-makes-webassembly-fast/) [6](https://hacks.mozilla.org/?p=30522)
+* **2017-06-30 -- Giving Better Code Reviews** - [A developers take](https://medium.com/@mrjoelkemp/giving-better-code-reviews-16109e0fdd36) on what makes a good code review.
 
 ## Upcoming
-
+* **2017-07-07 -- Hackers taking over cars** - [Wired article](https://www.wired.com/2015/07/hackers-remotely-kill-jeep-highway/) about two hackers who broke into a Jeep remotely while it was being driven.
+* **2017-07-14 -- C++11 Range-Based For** - [Dr. Dobbs article](http://www.drdobbs.com/cpp/auto-types-and-range-based-for-statement/232900460) about using auto types and the new for() syntax for iterable elements.
 
 ## Other
 [[Proposed]] books and articles
