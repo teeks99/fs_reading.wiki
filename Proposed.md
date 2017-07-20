@@ -11,6 +11,7 @@
 * **Harvard lecture: Scalability, Load balancing, Caching, Backend Database considerations** - [Harvard's CS75 Web Development, 1:45 hours, watch before group meeting](https://www.youtube.com/watch?v=-W9F__D3oY4&feature=youtu.be) Taken from https://github.com/donnemartin/system-design-primer
 * **Data Oriented Design, an Alternative to OOP** - [Cpp-con, 1:30 hours, watch before group meeting](https://www.youtube.com/watch?v=rX0ItVEVjHc&list=WL&index=6)
 * **C is Insecure** - A [Death to C](https://techcrunch.com/2017/07/16/death-to-c/) article from tech crunch that advocates for things like rust, and [another](https://techcrunch.com/2016/10/01/learned-helplessness-and-the-languages-of-dao/) that gets into more formal solutions.
+* **Static Analysis** - [Overview of Static Analysis](https://www.theregister.co.uk/2011/05/14/static_code_analysis_101/) and [Why it is important for C/C++](https://hackernoon.com/why-you-should-really-care-about-c-c-static-analysis-db13f4463b2d). Bonus: [clang static analyzer](https://clang-analyzer.llvm.org/), [cppcheck](http://cppcheck.sourceforge.net/)
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
