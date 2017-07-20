@@ -10,6 +10,7 @@
 * **Create Microservices** - How to [Create a Microservice](https://smartbear.com/learn/api-design/how-to-create-a-microservices-setup/)
 * **Harvard lecture: Scalability, Load balancing, Caching, Backend Database considerations** - [Harvard's CS75 Web Development, 1:45 hours, watch before group meeting](https://www.youtube.com/watch?v=-W9F__D3oY4&feature=youtu.be) Taken from https://github.com/donnemartin/system-design-primer
 * **Data Oriented Design, an Alternative to OOP** - [Cpp-con, 1:30 hours, watch before group meeting](https://www.youtube.com/watch?v=rX0ItVEVjHc&list=WL&index=6)
+* **C is Insecure** - A [Death to C](https://techcrunch.com/2017/07/16/death-to-c/) article from tech crunch that advocates for things like rust, and [another](https://techcrunch.com/2016/10/01/learned-helplessness-and-the-languages-of-dao/) that gets into more formal solutions.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
