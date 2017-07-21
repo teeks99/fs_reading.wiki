@@ -48,6 +48,7 @@
 * **2017-06-30 -- Giving Better Code Reviews** - [A developers take](https://medium.com/@mrjoelkemp/giving-better-code-reviews-16109e0fdd36) on what makes a good code review.
 * **2017-07-07 -- Hackers taking over cars** - [Wired article](https://www.wired.com/2015/07/hackers-remotely-kill-jeep-highway/) about two hackers who broke into a Jeep remotely while it was being driven.
 * **2017-07-14 -- C++11 Range-Based For** - [Dr. Dobbs article](http://www.drdobbs.com/cpp/auto-types-and-range-based-for-statement/232900460) about using auto types and the new for() syntax for iterable elements.
+* **2017-07-21 -- Modern Usage of REST** - A high level example of using [REST with PHP](https://code.tutsplus.com/tutorials/a-beginners-guide-to-http-and-rest--net-16340), and a more theoretical [Dr. Dobbs article](http://www.drdobbs.com/web-development/restful-web-services-a-tutorial/240169069).
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
