@@ -20,6 +20,7 @@
 * Rapid Development – Steve McConnell (project management based)
 * Peopleware (social side of software development)
 * Refactoring
+* [The Rust Programming Language](https://doc.rust-lang.org/book/second-edition/) - Second Edition
 
 # Topic Ideas
 * MapReduce/Hadoop
