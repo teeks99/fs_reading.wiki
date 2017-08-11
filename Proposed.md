@@ -9,6 +9,7 @@
 * **Create Microservices** - How to [Create a Microservice](https://smartbear.com/learn/api-design/how-to-create-a-microservices-setup/)
 * **Harvard lecture: Scalability, Load balancing, Caching, Backend Database considerations** - [Harvard's CS75 Web Development, 1:45 hours, watch before group meeting](https://www.youtube.com/watch?v=-W9F__D3oY4&feature=youtu.be) Taken from https://github.com/donnemartin/system-design-primer
 * **Data Oriented Design, an Alternative to OOP** - [Cpp-con, 1:30 hours, watch before group meeting](https://www.youtube.com/watch?v=rX0ItVEVjHc&list=WL&index=6)
+* ** Hacker-Proof Code [Confirmed](https://www.quantamagazine.org/formal-verification-creates-hacker-proof-code-20160920)
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
