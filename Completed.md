@@ -50,6 +50,7 @@
 * **2017-07-14 -- C++11 Range-Based For** - [Dr. Dobbs article](http://www.drdobbs.com/cpp/auto-types-and-range-based-for-statement/232900460) about using auto types and the new for() syntax for iterable elements.
 * **2017-07-21 -- Modern Usage of REST** - A high level example of using [REST with PHP](https://code.tutsplus.com/tutorials/a-beginners-guide-to-http-and-rest--net-16340), and a more theoretical [Dr. Dobbs article](http://www.drdobbs.com/web-development/restful-web-services-a-tutorial/240169069).
 * **2017-08-04 -- How DNS Works In Six Steps** - [Verisign's](https://www.verisign.com/en_US/website-presence/online/how-dns-works/index.xhtml) description of how DNS works with fun graphics.
+* **2017-08-11 -- C is Insecure** - A [Death to C](https://techcrunch.com/2017/07/16/death-to-c/) article from tech crunch that advocates for things like rust, and [another](https://techcrunch.com/2016/10/01/learned-helplessness-and-the-languages-of-dao/) that gets into more formal solutions.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
