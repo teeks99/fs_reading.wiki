@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2017-08-18 -- Static Analysis** - [Overview of Static Analysis](https://www.theregister.co.uk/2011/05/14/static_code_analysis_101/) and [Why it is important for C/C++](https://hackernoon.com/why-you-should-really-care-about-c-c-static-analysis-db13f4463b2d). Bonus: [clang static analyzer](https://clang-analyzer.llvm.org/), [cppcheck](http://cppcheck.sourceforge.net/)
+* **2017-08-18 -- Static Analysis** - [Overview of Static Analysis](https://www.theregister.co.uk/2011/05/14/static_code_analysis_101/) and [Why it is important for C/C++](https://hackernoon.com/why-you-should-really-care-about-c-c-static-analysis-db13f4463b2d). Bonus: [clang static analyzer](https://clang-analyzer.llvm.org/), [cppcheck](http://cppcheck.sourceforge.net/), [sonarcube](https://www.sonarsource.com/products/codeanalyzers/sonarcfamilyforcpp.html)
 
 ## Upcoming
 
