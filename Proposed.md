@@ -1,8 +1,4 @@
 # Articles
-* **Understanding C++11 R-value References** - [Perfect Forwarding in C++11](https://agop.me/post/perfect-forwarding-cpp-11.html) has a good walkthrough of r-value references and how to correctly pass data structures into functions in C++ 11.
-* **C++11 Method Qualifiers** - Using [override, final, default and delete](https://www.go4expert.com/articles/cpp-11-qualifiers-functions-override-t34578/) keywords on functions to control when then exist.
-* **Open source in Aerospace** - Ball Aerospace [opened up](https://www.wired.com/2017/04/aerospace-coder-drags-stodgy-industry-toward-open-source/) one of their spacecraft algorithms, but it was a fight to get there.
-* **Radical Candor** - [Radical Candor](http://firstround.com/review/radical-candor-the-surprising-secret-to-being-a-good-boss/) The Surprising Secret to Being a Good Boss
 * **Ember.js** - What is [Ember](https://guides.emberjs.com/v2.13.0/)?
 * **Multi-Process Architecture** - [Chrome's Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
 * **C++ Reflection** - [An Introduction to Reflection in C++](http://jackieokay.com/2017/04/13/reflection1.html) talks about where reflection (getting type information back to the program) stands and where it is going.
