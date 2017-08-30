@@ -7,6 +7,7 @@
 * **Data Oriented Design, an Alternative to OOP** - [Cpp-con, 1:30 hours, watch before group meeting](https://www.youtube.com/watch?v=rX0ItVEVjHc&list=WL&index=6)
 * **Hacker-Proof Code [Confirmed](https://www.quantamagazine.org/formal-verification-creates-hacker-proof-code-20160920)**
 * **Continuous Integration is [Dead](http://www.yegor256.com/2014/10/08/continuous-integration-is-dead.html)**
+* **Better Continuous Delivery with AI** - [Use AI](https://thenextweb.com/contributors/2017/08/27/ai-continuous-delivery-model-future-software-development/#.tnw_CR9lLtMX) to improve the speed/quality/etc of software deliveries.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
