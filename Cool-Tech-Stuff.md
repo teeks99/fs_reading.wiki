@@ -14,3 +14,5 @@ _A page of fun / cool related tech things that us FS members might enjoy!_
 ![Sanitize Inputs](https://imgs.xkcd.com/comics/exploits_of_a_mom.png)
 ---
 ![Worth the time](https://imgs.xkcd.com/comics/is_it_worth_the_time.png)
+---
+![Tasks](https://imgs.xkcd.com/comics/tasks.png)
