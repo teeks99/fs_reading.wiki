@@ -8,6 +8,7 @@
 * **Hacker-Proof Code [Confirmed](https://www.quantamagazine.org/formal-verification-creates-hacker-proof-code-20160920)**
 * **Continuous Integration is [Dead](http://www.yegor256.com/2014/10/08/continuous-integration-is-dead.html)**
 * **Better Continuous Delivery with AI** - [Use AI](https://thenextweb.com/contributors/2017/08/27/ai-continuous-delivery-model-future-software-development/#.tnw_CR9lLtMX) to improve the speed/quality/etc of software deliveries.
+* **Programming Languages Around the World** - A researcher at StackOverflow did [an analysis](https://stackoverflow.blog/2017/08/29/tale-two-industries-programming-languages-differ-wealthy-developing-countries/) of what languages/technologies are used around the world.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
