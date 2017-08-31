@@ -4,3 +4,5 @@ _A page of fun / cool related tech things that us FS members might enjoy!_
 * [XKCD](https://xkcd.com/):  A science/engineering/tech based comic, created by a former NASA engineer.
 * [CodeFights](https://codefights.com/): "the most fun way to practice your programming skills".
 * [Wait But Why](https://waitbutwhy.com/): Interesting long-form posts about varied topics, some good ones on AI.
+
+![Python is the best language](https://imgs.xkcd.com/comics/python.png)
