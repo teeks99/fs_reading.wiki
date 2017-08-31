@@ -5,5 +5,7 @@ _A page of fun / cool related tech things that us FS members might enjoy!_
 * [CodeFights](https://codefights.com/): "the most fun way to practice your programming skills".
 * [Wait But Why](https://waitbutwhy.com/): Interesting long-form posts about varied topics, some good ones on AI.
 
+# Selected Cartoons
 ![Python is the best language](https://imgs.xkcd.com/comics/python.png)
 ![Don't use goto](https://imgs.xkcd.com/comics/goto.png)
+![Sanitize Inputs](https://imgs.xkcd.com/comics/exploits_of_a_mom.png)
