@@ -53,6 +53,7 @@
 * **2017-08-11 -- C is Insecure** - A [Death to C](https://techcrunch.com/2017/07/16/death-to-c/) article from tech crunch that advocates for things like rust, and [another](https://techcrunch.com/2016/10/01/learned-helplessness-and-the-languages-of-dao/) that gets into more formal solutions.
 * **2017-08-18 -- Static Analysis** - [Overview of Static Analysis](https://www.theregister.co.uk/2011/05/14/static_code_analysis_101/) and [Why it is important for C/C++](https://hackernoon.com/why-you-should-really-care-about-c-c-static-analysis-db13f4463b2d). Bonus: [clang static analyzer](https://clang-analyzer.llvm.org/), [cppcheck](http://cppcheck.sourceforge.net/), [sonarcube](https://www.sonarsource.com/products/codeanalyzers/sonarcfamilyforcpp.html)
 * **2017-08-25 -- Ethereum** - Like bitcoin, but [ethereum](https://bitsonblocks.net/2016/10/02/a-gentle-introduction-to-ethereum/) allows processing to happen inside transactions.
+* **2017-09-01 -- Understanding C++11 R-value References** - [Perfect Forwarding in C++11](https://agop.me/post/perfect-forwarding-cpp-11.html) has a good walkthrough of r-value references and how to correctly pass data structures into functions in C++ 11.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
