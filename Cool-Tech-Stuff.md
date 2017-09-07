@@ -4,6 +4,7 @@ _A page of fun / cool related tech things that us FS members might enjoy!_
 * [XKCD](https://xkcd.com/):  A science/engineering/tech based comic, created by a former NASA engineer.
 * [CodeFights](https://codefights.com/): "the most fun way to practice your programming skills".
 * [Wait But Why](https://waitbutwhy.com/): Interesting long-form posts about varied topics, some good ones on AI.
+* [SharpLab.io](https://sharplab.io): A C# based codepen for looking at the IL/IR and JIT ASM compilation of C#, F#, or Visual Basic code.
 ---
 # Selected Cartoons
 
