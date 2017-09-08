@@ -10,6 +10,8 @@
 * **Better Continuous Delivery with AI** - [Use AI](https://thenextweb.com/contributors/2017/08/27/ai-continuous-delivery-model-future-software-development/#.tnw_CR9lLtMX) to improve the speed/quality/etc of software deliveries.
 * **Programming Languages Around the World** - A researcher at StackOverflow did [an analysis](https://stackoverflow.blog/2017/08/29/tale-two-industries-programming-languages-differ-wealthy-developing-countries/) of what languages/technologies are used around the world.
 * **[Windows switch to Git](https://arstechnica.com/information-technology/2017/05/90-of-windows-devs-now-using-git-creating-1760-windows-builds-per-day/)** almost complete: 8,500 commits and 1,760 builds each day
+* **Continuous Integration Patterns and Anti-Patterns** - What [practices to shoot for (and avoid)](https://dzone.com/refcardz/continuous-integration) in your CI project.
+* **Continuous Testing** - 
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
