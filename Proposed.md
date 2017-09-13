@@ -12,6 +12,7 @@
 * **[Windows switch to Git](https://arstechnica.com/information-technology/2017/05/90-of-windows-devs-now-using-git-creating-1760-windows-builds-per-day/)** almost complete: 8,500 commits and 1,760 builds each day
 * **Continuous Integration Patterns and Anti-Patterns** - What [practices to shoot for (and avoid)](https://dzone.com/refcardz/continuous-integration) in your CI project.
 * **Continuous Testing** - 
+* **[Why relying on your users to report errors is the dumbest thing you’ll ever do](https://medium.freecodecamp.org/why-relying-on-your-users-to-report-errors-is-the-dumbest-thing-youll-ever-do-cca307fa67f0)**, a brief discussion on the fundamentals of error report tracking, and an introduction to a few off the self solutions.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
