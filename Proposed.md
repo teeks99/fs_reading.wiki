@@ -13,6 +13,7 @@
 * **Continuous Integration Patterns and Anti-Patterns** - What [practices to shoot for (and avoid)](https://dzone.com/refcardz/continuous-integration) in your CI project.
 * **Continuous Testing** - 
 * **[Why relying on your users to report errors is the dumbest thing you’ll ever do](https://medium.freecodecamp.org/why-relying-on-your-users-to-report-errors-is-the-dumbest-thing-youll-ever-do-cca307fa67f0)**, a brief discussion on the fundamentals of error report tracking, and an introduction to a few off the self solutions.
+* **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
