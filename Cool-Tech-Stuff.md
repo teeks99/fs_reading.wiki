@@ -5,6 +5,8 @@ _A page of fun / cool related tech things that us FS members might enjoy!_
 * [CodeFights](https://codefights.com/): "the most fun way to practice your programming skills".
 * [Wait But Why](https://waitbutwhy.com/): Interesting long-form posts about varied topics, some good ones on AI.
 * [SharpLab.io](https://sharplab.io): A C# based codepen for looking at the IL/IR and JIT ASM compilation of C#, F#, or Visual Basic code.
+* [https://news.ycombinator.com/](https://news.ycombinator.com/): Commonly referred to as "hacker news". General tech news and news from the startup world.
+
 ---
 # Selected Cartoons
 
