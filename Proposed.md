@@ -11,9 +11,10 @@
 * **Programming Languages Around the World** - A researcher at StackOverflow did [an analysis](https://stackoverflow.blog/2017/08/29/tale-two-industries-programming-languages-differ-wealthy-developing-countries/) of what languages/technologies are used around the world.
 * **[Windows switch to Git](https://arstechnica.com/information-technology/2017/05/90-of-windows-devs-now-using-git-creating-1760-windows-builds-per-day/)** almost complete: 8,500 commits and 1,760 builds each day
 * **Continuous Integration Patterns and Anti-Patterns** - What [practices to shoot for (and avoid)](https://dzone.com/refcardz/continuous-integration) in your CI project.
-* **Continuous Testing** - 
 * **[Why relying on your users to report errors is the dumbest thing you’ll ever do](https://medium.freecodecamp.org/why-relying-on-your-users-to-report-errors-is-the-dumbest-thing-youll-ever-do-cca307fa67f0)**, a brief discussion on the fundamentals of error report tracking, and an introduction to a few off the self solutions.
 * **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
+* **When to Optimize** - [Trading off Performance and Readability](https://arne-mertz.de/2015/03/simple-and-clean-code-vs-performance/) and [When optimizing prematurely fails](http://goodmath.scientopia.org/2011/05/03/the-perils-of-premature-optimization/)
+* **Optimize More** - ['Premature optimization is evil' is a myth](http://joeduffyblog.com/2010/09/06/the-premature-optimization-is-evil-myth/)
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
