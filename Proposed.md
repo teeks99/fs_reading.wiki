@@ -16,6 +16,7 @@
 * **When to Optimize** - [Trading off Performance and Readability](https://arne-mertz.de/2015/03/simple-and-clean-code-vs-performance/) and [When optimizing prematurely fails](http://goodmath.scientopia.org/2011/05/03/the-perils-of-premature-optimization/)
 * **Optimize More** - ['Premature optimization is evil' is a myth](http://joeduffyblog.com/2010/09/06/the-premature-optimization-is-evil-myth/)
 * **CMake** - [Learning CMake with Examples](http://derekmolloy.ie/hello-world-introductions-to-cmake/)
+* **Continuous Testing** - An [article](https://dzone.com/refcardz/continuous-testing-101) focused on the automated testing aspects of CI.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
