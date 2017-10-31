@@ -5,7 +5,7 @@ This is the page for the FS Reading Group to collaborate on what we're doing.
 Anyone in FS is free to edit the site, unfortunately you need to create an account. Once you have it, e-mail Tom Kent and he'll add you as a user that can make edits.
 
 ## Current
-* **2017-10-27 -- Optimize More** - ['Premature optimization is evil' is a myth](http://joeduffyblog.com/2010/09/06/the-premature-optimization-is-evil-myth/)
+* **2017-11-01 -- Optimize More** - ['Premature optimization is evil' is a myth](http://joeduffyblog.com/2010/09/06/the-premature-optimization-is-evil-myth/)
 
 ## Upcoming
 * **2017-11-03 -- [Windows switch to Git](https://arstechnica.com/information-technology/2017/05/90-of-windows-devs-now-using-git-creating-1760-windows-builds-per-day/)** almost complete: 8,500 commits and 1,760 builds each day
