@@ -59,6 +59,7 @@
 * **2017-09-22 -- Open source in Aerospace** - Ball Aerospace [opened up](https://www.wired.com/2017/04/aerospace-coder-drags-stodgy-industry-toward-open-source/) one of their spacecraft algorithms, but it was a fight to get there.
 * **2017-10-13 -- CMake** - [Learning CMake with Examples](http://derekmolloy.ie/hello-world-introductions-to-cmake/)
 * **2017-10-20 -- When to Optimize** - [Trading off Performance and Readability](https://arne-mertz.de/2015/03/simple-and-clean-code-vs-performance/) and [When optimizing prematurely fails](http://goodmath.scientopia.org/2011/05/03/the-perils-of-premature-optimization/)
+* **2017-11-01 -- Optimize More** - ['Premature optimization is evil' is a myth](http://joeduffyblog.com/2010/09/06/the-premature-optimization-is-evil-myth/)
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
