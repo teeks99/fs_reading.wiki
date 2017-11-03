@@ -6,10 +6,10 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 * **2017-11-10 -- [Windows switch to Git](https://arstechnica.com/information-technology/2017/05/90-of-windows-devs-now-using-git-creating-1760-windows-builds-per-day/)** almost complete: 8,500 commits and 1,760 builds each day
-* **2017-11-17 -- Programming Languages Around the World** - A researcher at StackOverflow did [an analysis](https://stackoverflow.blog/2017/08/29/tale-two-industries-programming-languages-differ-wealthy-developing-countries/) of what languages/technologies are used around the world.
 
 ## Upcoming
 
+* **2017-11-17 -- Programming Languages Around the World** - A researcher at StackOverflow did [an analysis](https://stackoverflow.blog/2017/08/29/tale-two-industries-programming-languages-differ-wealthy-developing-countries/) of what languages/technologies are used around the world.
 
 
 ## Other
