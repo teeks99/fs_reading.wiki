@@ -8,11 +8,9 @@
 * **Hacker-Proof Code [Confirmed](https://www.quantamagazine.org/formal-verification-creates-hacker-proof-code-20160920)**
 * **Continuous Integration is [Dead](http://www.yegor256.com/2014/10/08/continuous-integration-is-dead.html)**
 * **Better Continuous Delivery with AI** - [Use AI](https://thenextweb.com/contributors/2017/08/27/ai-continuous-delivery-model-future-software-development/#.tnw_CR9lLtMX) to improve the speed/quality/etc of software deliveries.
-* **Continuous Integration Patterns and Anti-Patterns** - What [practices to shoot for (and avoid)](https://dzone.com/refcardz/continuous-integration) in your CI project.
 * **[Why relying on your users to report errors is the dumbest thing you’ll ever do](https://medium.freecodecamp.org/why-relying-on-your-users-to-report-errors-is-the-dumbest-thing-youll-ever-do-cca307fa67f0)**, a brief discussion on the fundamentals of error report tracking, and an introduction to a few off the self solutions.
 * **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 * **Continuous Testing** - An [article](https://dzone.com/refcardz/continuous-testing-101) focused on the automated testing aspects of CI.
-* **Static Analysis in Action** - [John Carmack's journey into Static Analysis](https://www.viva64.com/en/a/0087/)
 * **[KRACK Attacks](https://www.krackattacks.com/#faq)** A recently found vulnerability within WiFi's WPA2 encryption protocol and how the [standards process](https://www.wired.com/story/krack-wi-fi-meltdown-open-standards/) lead to this.
 
 # Books
