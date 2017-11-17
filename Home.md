@@ -8,7 +8,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 **2017-12-08 - Continuous Integration Patterns and Anti-Patterns** - What [practices to shoot for (and avoid)](https://dzone.com/refcardz/continuous-integration) in your CI project.
 
 ## Upcoming
-**2017-12-15 - **Static Analysis in Action** - [John Carmack's journey into Static Analysis](https://www.viva64.com/en/a/0087/)
+**2017-12-15 - Static Analysis in Action** - [John Carmack's journey into Static Analysis](https://www.viva64.com/en/a/0087/)
 
 
 ## Other
