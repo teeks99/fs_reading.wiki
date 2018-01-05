@@ -14,7 +14,8 @@
 * **[KRACK Attacks](https://www.krackattacks.com/#faq)** A recently found vulnerability within WiFi's WPA2 encryption protocol and how the [standards process](https://www.wired.com/story/krack-wi-fi-meltdown-open-standards/) lead to this.
 * **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
 * **The State of Javascript in 2017** - The [results](https://stateofjs.com/2017/introduction/) of a survey of Javascript developers, good details about what frameworks people are using.
-* **JAM Stack** - The [JAM Stack](https://builtvisible.com/go-static-try-jamstack/) is being pushed as the modern replacement for the LAMP stack: JavaScript, APIs, and Markdown (statically generated), no server side processing. 
+* **JAM Stack** - The [JAM Stack](https://builtvisible.com/go-static-try-jamstack/) is being pushed as the modern replacement for the LAMP stack: JavaScript, APIs, and Markdown (statically generated), no server side processing.
+* **Docker Overview** - An [overview](https://medium.freecodecamp.org/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b) of docker, what it does, and how it is different from virtual machines.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
