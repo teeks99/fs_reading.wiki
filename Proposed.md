@@ -12,7 +12,7 @@
 * **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 * **Continuous Testing** - An [article](https://dzone.com/refcardz/continuous-testing-101) focused on the automated testing aspects of CI.
 * **[KRACK Attacks](https://www.krackattacks.com/#faq)** A recently found vulnerability within WiFi's WPA2 encryption protocol and how the [standards process](https://www.wired.com/story/krack-wi-fi-meltdown-open-standards/) lead to this.
-* **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) go is the answer.
+* **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
 * **The State of Javascript in 2017** - The [results](https://stateofjs.com/2017/introduction/) of a survey of Javascript developers, good details about what frameworks people are using.
 * **JAM Stack** - The [JAM Stack](https://builtvisible.com/go-static-try-jamstack/) is being pushed as the modern replacement for the LAMP stack: JavaScript, APIs, and Markdown (statically generated), no server side processing. 
 
