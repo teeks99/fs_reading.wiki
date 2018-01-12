@@ -62,8 +62,9 @@
 * **2017-11-01 -- Optimize More** - ['Premature optimization is evil' is a myth](http://joeduffyblog.com/2010/09/06/the-premature-optimization-is-evil-myth/)
 * **2017-11-10 -- [Windows switch to Git](https://arstechnica.com/information-technology/2017/05/90-of-windows-devs-now-using-git-creating-1760-windows-builds-per-day/)** almost complete: 8,500 commits and 1,760 builds each day
 * **2017-11-17 -- Programming Languages Around the World** - A researcher at StackOverflow did [an analysis](https://stackoverflow.blog/2017/08/29/tale-two-industries-programming-languages-differ-wealthy-developing-countries/) of what languages/technologies are used around the world.
-**2017-12-15 - Continuous Integration Patterns and Anti-Patterns** - What [practices to shoot for (and avoid)](https://dzone.com/refcardz/continuous-integration) in your CI project.
-**2018-01-05 - Static Analysis in Action** - [John Carmack's journey into Static Analysis](https://www.viva64.com/en/a/0087/)
+* **2017-12-15 - Continuous Integration Patterns and Anti-Patterns** - What [practices to shoot for (and avoid)](https://dzone.com/refcardz/continuous-integration) in your CI project.
+* **2018-01-05 - Static Analysis in Action** - [John Carmack's journey into Static Analysis](https://www.viva64.com/en/a/0087/)
+* **2018-01-12 -- Continuous Integration is [Dead](http://www.yegor256.com/2014/10/08/continuous-integration-is-dead.html)**
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
