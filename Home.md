@@ -5,7 +5,7 @@ This is the page for the FS Reading Group to collaborate on what we're doing.
 Anyone in FS is free to edit the site, unfortunately you need to create an account. Once you have it, e-mail Tom Kent and he'll add you as a user that can make edits.
 
 ## Current
-* **2018-01-26 -- Docker Overview** - An [overview](https://medium.freecodecamp.org/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b) of docker, what it does, and how it is different from virtual machines.
+* **2018-02-02 -- Docker Overview** - An [overview](https://medium.freecodecamp.org/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b) of docker, what it does, and how it is different from virtual machines.
 
 ## Upcoming
 
