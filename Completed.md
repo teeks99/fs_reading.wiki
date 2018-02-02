@@ -66,6 +66,7 @@
 * **2018-01-05 - Static Analysis in Action** - [John Carmack's journey into Static Analysis](https://www.viva64.com/en/a/0087/)
 * **2018-01-12 -- Continuous Integration is [Dead](http://www.yegor256.com/2014/10/08/continuous-integration-is-dead.html)**
 * **2018-01-19 -- The State of Javascript in 2017** - The [results](https://stateofjs.com/2017/introduction/) of a survey of Javascript developers, good details about what frameworks people are using.
+* **2018-02-02 -- Docker Overview** - An [overview](https://medium.freecodecamp.org/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b) of docker, what it does, and how it is different from virtual machines.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
