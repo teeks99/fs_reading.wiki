@@ -10,6 +10,7 @@
 * **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
 * **JAM Stack** - The [JAM Stack](https://builtvisible.com/go-static-try-jamstack/) is being pushed as the modern replacement for the LAMP stack: JavaScript, APIs, and Markdown (statically generated), no server side processing.
 * **Setting Up a Static Site** - [Making a Static Blog with Pelican](http://nafiulis.me/making-a-static-blog-with-pelican.html), having a CMS that generates HTML that can be put anywhere, including github pages, which allows managing the content in Git.
+* **Rewriting Git History** - [Understanding Git Filter-banch and the Git Storage Model](https://manishearth.github.io/blog/2017/03/05/understanding-git-filter-branch/) allows you to re-write things in the past (remove a mistakenly checked in binary) and split trees out into their own repositories.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
