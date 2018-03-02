@@ -9,6 +9,7 @@
 * **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 * **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
 * **JAM Stack** - The [JAM Stack](https://builtvisible.com/go-static-try-jamstack/) is being pushed as the modern replacement for the LAMP stack: JavaScript, APIs, and Markdown (statically generated), no server side processing.
+* **Setting Up a Static Site** - [Making a Static Blog with Pelican](http://nafiulis.me/making-a-static-blog-with-pelican.html), having a CMS that generates HTML that can be put anywhere, including github pages, which allows managing the content in Git.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
