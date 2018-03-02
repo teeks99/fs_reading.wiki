@@ -6,7 +6,6 @@
 * **Harvard lecture: Scalability, Load balancing, Caching, Backend Database considerations** - [Harvard's CS75 Web Development, 1:45 hours, watch before group meeting](https://www.youtube.com/watch?v=-W9F__D3oY4&feature=youtu.be) Taken from https://github.com/donnemartin/system-design-primer
 * **Data Oriented Design, an Alternative to OOP** - [Cpp-con, 1:30 hours, watch before group meeting](https://www.youtube.com/watch?v=rX0ItVEVjHc&list=WL&index=6)
 * **Hacker-Proof Code [Confirmed](https://www.quantamagazine.org/formal-verification-creates-hacker-proof-code-20160920)**
-* **[Why relying on your users to report errors is the dumbest thing you’ll ever do](https://medium.freecodecamp.org/why-relying-on-your-users-to-report-errors-is-the-dumbest-thing-youll-ever-do-cca307fa67f0)**, a brief discussion on the fundamentals of error report tracking, and an introduction to a few off the self solutions.
 * **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 * **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
 * **JAM Stack** - The [JAM Stack](https://builtvisible.com/go-static-try-jamstack/) is being pushed as the modern replacement for the LAMP stack: JavaScript, APIs, and Markdown (statically generated), no server side processing.
