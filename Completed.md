@@ -70,6 +70,7 @@
 * **2018-02-09 -- [KRACK Attacks](https://www.krackattacks.com/#faq)** A recently found vulnerability within WiFi's WPA2 encryption protocol and how the [standards process](https://www.wired.com/story/krack-wi-fi-meltdown-open-standards/) lead to this.
 * **2018-02-16 -- Better Continuous Delivery with AI** - [Use AI](https://thenextweb.com/contributors/2017/08/27/ai-continuous-delivery-model-future-software-development/#.tnw_CR9lLtMX) to improve the speed/quality/etc of software deliveries.
 * **2018-02-23 -- Continuous Testing** - An [article](https://dzone.com/refcardz/continuous-testing-101) focused on the automated testing aspects of CI.
+* **2018-03-02 -- [Why relying on your users to report errors is the dumbest thing you’ll ever do](https://medium.freecodecamp.org/why-relying-on-your-users-to-report-errors-is-the-dumbest-thing-youll-ever-do-cca307fa67f0)**, a brief discussion on the fundamentals of error report tracking, and an introduction to a few off the self solutions.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
