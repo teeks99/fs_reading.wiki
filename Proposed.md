@@ -9,6 +9,7 @@
 * **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 * **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
 * **Rewriting Git History** - [Understanding Git Filter-banch and the Git Storage Model](https://manishearth.github.io/blog/2017/03/05/understanding-git-filter-branch/) allows you to re-write things in the past (remove a mistakenly checked in binary) and split trees out into their own repositories.
+* **Building Chrome with Clang** - Google is [now using the Clang compiler](http://blog.llvm.org/2018/03/clang-is-now-used-to-build-chrome-for.html) to build its Chrome web browser for windows. They have improved Clang and its interoperability with Visual Studio, msvcrt, etc where it can be a usable replacement for msvc. 
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
