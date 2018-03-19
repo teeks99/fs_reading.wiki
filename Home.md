@@ -6,11 +6,10 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-03-16 -- Setting Up a Static Site** - [Making a Static Blog with Pelican](http://nafiulis.me/making-a-static-blog-with-pelican.html), having a CMS that generates HTML that can be put anywhere, including github pages, which allows managing the content in Git.
+* **2018-03-23 -- Keep Your Code Clean** - [Clean Code](https://codeburst.io/keeping-your-code-clean-d30bcffd1a10)
 
 ## Upcoming
 
-* **2018-03-23 -- Keep Your Code Clean** - [Clean Code](https://codeburst.io/keeping-your-code-clean-d30bcffd1a10)
 * **2018-03-30 -- Understanding SOLID Principles** [Part 1 - Dependency Inversion](https://codeburst.io/understanding-solid-principles-dependency-injection-d570c15560ab)
 * **2018-04-06 -- Understanding SOLID Principles** [Part 2 - Single Responsibility](https://codeburst.io/understanding-solid-principles-single-responsibility-b7c7ec0bf80)
 * **2018-04-13 -- Understanding SOLID Principles** [Part 3 - Open Closed Principle](https://codeburst.io/understanding-solid-principles-open-closed-principle-e2b588b6491f)
