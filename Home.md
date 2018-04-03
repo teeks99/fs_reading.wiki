@@ -6,11 +6,10 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-03-30 -- Understanding SOLID Principles** [Part 1 - Dependency Inversion](https://codeburst.io/understanding-solid-principles-dependency-injection-d570c15560ab)
+* **2018-04-06 -- Understanding SOLID Principles** [Part 2 - Single Responsibility](https://codeburst.io/understanding-solid-principles-single-responsibility-b7c7ec0bf80)
 
 ## Upcoming
 
-* **2018-04-06 -- Understanding SOLID Principles** [Part 2 - Single Responsibility](https://codeburst.io/understanding-solid-principles-single-responsibility-b7c7ec0bf80)
 * **2018-04-13 -- Understanding SOLID Principles** [Part 3 - Open Closed Principle](https://codeburst.io/understanding-solid-principles-open-closed-principle-e2b588b6491f)
 * **2018-04-20 -- Understanding SOLID Principles** [Part 4 - Interface Segregation Principle](https://codeburst.io/understanding-solid-principles-interface-segregation-principle-b2d57026cf6c)
 * **2018-04-27 -- Understanding SOLID Principles** [Part 5 - Liskov Substitution Principle](https://codeburst.io/understanding-solid-principles-liskov-substitution-principle-e7f35277d8d5)
