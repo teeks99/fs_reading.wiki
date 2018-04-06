@@ -9,6 +9,11 @@ _A page of fun / cool related tech things that us FS members might enjoy!_
 * [Online C++ (and other languages!) compiler](https://wandbox.org/), for trying things out.
 * [Tuples in C++17 are very cool](https://wandbox.org/permlink/hgpubgx2AawNr6wd)
 
+# Podcasts
+* [Security Now](https://twit.tv/shows/security-now)
+* [FLOSS Weekly](https://twit.tv/shows/floss-weekly)
+    * [FLOSS Weekly - Episode 477 - Rust](https://twit.tv/shows/floss-weekly/episodes/477?autostart=false)
+
 ---
 # Selected Cartoons
 
