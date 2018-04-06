@@ -1,0 +1,3 @@
+New to the reading group? Want to hit some of the highlights in the past? Look no further! Below is a curated list of some of the better articles we've done....in roughly the recommended order.
+
+* Clean Code - (Book) By: Robert C. Martin Publisher: Prentice Hall Pub. Date: August 1, 2008 Print ISBN-10: 0-13-235088-2 Print ISBN-13: 978-0-13-235088-4 Pages in Print Edition: 464 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/agile-development/9780136083238)
