@@ -76,6 +76,7 @@
 * **2018-03-23 -- Keep Your Code Clean** - [Clean Code](https://codeburst.io/keeping-your-code-clean-d30bcffd1a10)
 * **2018-03-30 -- Understanding SOLID Principles** [Part 1 - Dependency Inversion](https://codeburst.io/understanding-solid-principles-dependency-injection-d570c15560ab)
 * **2018-04-06 -- Understanding SOLID Principles** [Part 2 - Single Responsibility](https://codeburst.io/understanding-solid-principles-single-responsibility-b7c7ec0bf80)
+* **2018-04-13 -- Understanding SOLID Principles** [Part 3 - Open Closed Principle](https://codeburst.io/understanding-solid-principles-open-closed-principle-e2b588b6491f)
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
