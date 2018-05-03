@@ -3,9 +3,6 @@
 * **Multi-Process Architecture** - [Chrome's Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
 * **C++ Reflection** - [An Introduction to Reflection in C++](http://jackieokay.com/2017/04/13/reflection1.html) talks about where reflection (getting type information back to the program) stands and where it is going.
 * **Create Microservices** - How to [Create a Microservice](https://smartbear.com/learn/api-design/how-to-create-a-microservices-setup/)
-* **Harvard lecture: Scalability, Load balancing, Caching, Backend Database considerations** - [Harvard's CS75 Web Development, 1:45 hours, watch before group meeting](https://www.youtube.com/watch?v=-W9F__D3oY4&feature=youtu.be) Taken from https://github.com/donnemartin/system-design-primer
-* **Data Oriented Design, an Alternative to OOP** - [Cpp-con, 1:30 hours, watch before group meeting](https://www.youtube.com/watch?v=rX0ItVEVjHc&list=WL&index=6)
-* **Hacker-Proof Code [Confirmed](https://www.quantamagazine.org/formal-verification-creates-hacker-proof-code-20160920)**
 * **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 * **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
 * **Rewriting Git History** - [Understanding Git Filter-banch and the Git Storage Model](https://manishearth.github.io/blog/2017/03/05/understanding-git-filter-branch/) allows you to re-write things in the past (remove a mistakenly checked in binary) and split trees out into their own repositories.
