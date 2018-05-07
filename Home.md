@@ -11,6 +11,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 ## Upcoming
 
 * **2018-05-18 -- Writing perfect software with formal specifications** [A look](https://www.quantamagazine.org/20160920-formal-verification-creates-hacker-proof-code/) at scientists that are developing tools to make software programs (including a drone MC) mathematically, provably secure.
+* **2018-05-25 -- Returning multiple values in C++17** - Blog on [refactoring raw pointers to C++17 for outputs](https://www.bfilipek.com/2018/04/refactoring-with-c17-stdoptional.html)
 
 ## Other
 [[Proposed]] books and articles
