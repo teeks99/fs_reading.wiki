@@ -5,7 +5,6 @@
 * **Create Microservices** - How to [Create a Microservice](https://smartbear.com/learn/api-design/how-to-create-a-microservices-setup/)
 * **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 * **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
-* **Rewriting Git History** - [Understanding Git Filter-banch and the Git Storage Model](https://manishearth.github.io/blog/2017/03/05/understanding-git-filter-branch/) allows you to re-write things in the past (remove a mistakenly checked in binary) and split trees out into their own repositories.
 * **Building Chrome with Clang** - Google is [now using the Clang compiler](http://blog.llvm.org/2018/03/clang-is-now-used-to-build-chrome-for.html) to build its Chrome web browser for windows. They have improved Clang and its interoperability with Visual Studio, msvcrt, etc where it can be a usable replacement for msvc. 
 * **Returning multiple values in C++17** - Blog on [refactoring raw pointers to C++17 for outputs](https://www.bfilipek.com/2018/04/refactoring-with-c17-stdoptional.html)
 * **C is not a low-level language** - An [article](https://queue.acm.org/detail.cfm?id=3212479) with good insights on how modern architecture is affecting software development.
