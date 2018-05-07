@@ -8,6 +8,7 @@
 * **Rewriting Git History** - [Understanding Git Filter-banch and the Git Storage Model](https://manishearth.github.io/blog/2017/03/05/understanding-git-filter-branch/) allows you to re-write things in the past (remove a mistakenly checked in binary) and split trees out into their own repositories.
 * **Building Chrome with Clang** - Google is [now using the Clang compiler](http://blog.llvm.org/2018/03/clang-is-now-used-to-build-chrome-for.html) to build its Chrome web browser for windows. They have improved Clang and its interoperability with Visual Studio, msvcrt, etc where it can be a usable replacement for msvc. 
 * **Returning multiple values in C++17** - Blog on [refactoring raw pointers to C++17 for outputs](https://www.bfilipek.com/2018/04/refactoring-with-c17-stdoptional.html)
+* **C is not a low-level language** - An [article](https://queue.acm.org/detail.cfm?id=3212479) with good insights on how modern architecture is affecting software development.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
