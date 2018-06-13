@@ -5,6 +5,7 @@
 * **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 * **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
 * **Building Chrome with Clang** - Google is [now using the Clang compiler](http://blog.llvm.org/2018/03/clang-is-now-used-to-build-chrome-for.html) to build its Chrome web browser for windows. They have improved Clang and its interoperability with Visual Studio, msvcrt, etc where it can be a usable replacement for msvc. 
+* **Developers Should Abandon Agile** - The word "Agile" has been corrupted to mean all kinds of things, many go against the primary agile principles. This [article](https://ronjeffries.com/articles/018-01ff/abandon-1/) gives advice how to stay afloat and make good code in this world.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
