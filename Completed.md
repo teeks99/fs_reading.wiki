@@ -83,6 +83,7 @@
 * **2018-05-18 -- Returning multiple values in C++17** - Blog on [refactoring raw pointers to C++17 for outputs](https://www.bfilipek.com/2018/04/refactoring-with-c17-stdoptional.html)
 * **2018-06-01 -- C is not a low-level language** - An [article](https://queue.acm.org/detail.cfm?id=3212479) with good insights on how modern architecture is affecting software development.
 * **2018-06-15 -- Create Microservices** - How to [Create a Microservice](https://smartbear.com/learn/api-design/how-to-create-a-microservices-setup/)
+* **2018-06-29 -- Developers Should Abandon Agile** - The word "Agile" has been corrupted to mean all kinds of things, many go against the primary agile principles. This [article](https://ronjeffries.com/articles/018-01ff/abandon-1/) gives advice how to stay afloat and make good code in this world.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
