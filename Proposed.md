@@ -1,7 +1,6 @@
 # Articles
 * **Ember.js** - What is [Ember](https://guides.emberjs.com/v2.13.0/)?
 * **Multi-Process Architecture** - [Chrome's Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
-* **C++ Reflection** - [An Introduction to Reflection in C++](http://jackieokay.com/2017/04/13/reflection1.html) talks about where reflection (getting type information back to the program) stands and where it is going.
 * **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 * **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
 * **Building Chrome with Clang** - Google is [now using the Clang compiler](http://blog.llvm.org/2018/03/clang-is-now-used-to-build-chrome-for.html) to build its Chrome web browser for windows. They have improved Clang and its interoperability with Visual Studio, msvcrt, etc where it can be a usable replacement for msvc. 
