@@ -84,6 +84,7 @@
 * **2018-06-01 -- C is not a low-level language** - An [article](https://queue.acm.org/detail.cfm?id=3212479) with good insights on how modern architecture is affecting software development.
 * **2018-06-15 -- Create Microservices** - How to [Create a Microservice](https://smartbear.com/learn/api-design/how-to-create-a-microservices-setup/)
 * **2018-06-29 -- Developers Should Abandon Agile** - The word "Agile" has been corrupted to mean all kinds of things, many go against the primary agile principles. This [article](https://ronjeffries.com/articles/018-01ff/abandon-1/) gives advice how to stay afloat and make good code in this world.
+* **2018-07-06 -- C++ Reflection** - [An Introduction to Reflection in C++](https://web.archive.org/web/20171224220129/http://jackieokay.com/2017/04/13/reflection1.html) talks about where reflection (getting type information back to the program) stands and where it is going.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
