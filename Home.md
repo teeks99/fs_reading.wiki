@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-07-13 -- C++ Smart Pointers** - Let the compiler manage your memory: [Overview](https://meetingcpp.com/index.php/br/items/an-overview-on-smart-pointers.html) and [More Detailed](http://www.codeproject.com/Articles/541067/Cplusplus-Smart-Pointers)
+* **2018-07-20 -- Git Workflows** An introduction to the [four main workflows for git](https://www.atlassian.com/git/tutorials/comparing-workflows/)
 
 ## Upcoming
 
