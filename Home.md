@@ -6,7 +6,8 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-07-20 -- Git Workflows** An introduction to the [four main workflows for git](https://www.atlassian.com/git/tutorials/comparing-workflows/)
+* **2018-07-27 -- Test Driven Development** [The authoritative introduction](http://agiledata.org/essays/tdd.html) to test driven development. Plus (if there is time):
+* **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 
 ## Upcoming
 
