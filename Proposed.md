@@ -4,6 +4,7 @@
 * **C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
 * **Building Chrome with Clang** - Google is [now using the Clang compiler](http://blog.llvm.org/2018/03/clang-is-now-used-to-build-chrome-for.html) to build its Chrome web browser for windows. They have improved Clang and its interoperability with Visual Studio, msvcrt, etc where it can be a usable replacement for msvc.
 * **Releasing software with rings and feature flags** - [Overview](https://opensource.com/article/18/2/feature-flags-ring-deployment-model) of how rings and feature flags can be used in release methods. More [details on them being used in practice](https://opensource.com/article/18/7/does-progressive-exposure-really-come-cost)
+* **Learn how programming languages work** - [By making a new toy language](https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df)
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
