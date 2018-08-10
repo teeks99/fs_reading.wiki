@@ -6,8 +6,9 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-08-03 -- Test Driven Development** [The authoritative introduction](http://agiledata.org/essays/tdd.html) to test driven development. Plus (if there is time):
-* **[Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
+* **2018-08-17 -- Releasing software with rings and feature flags** - [Overview](https://opensource.com/article/18/2/feature-flags-ring-deployment-model) of how rings and feature flags can be used in release methods. More [details on them being used in practice](https://opensource.com/article/18/7/does-progressive-exposure-really-come-cost)
+
+
 
 ## Upcoming
 
