@@ -6,7 +6,8 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-08-17 -- Releasing software with rings and feature flags** - [Overview](https://opensource.com/article/18/2/feature-flags-ring-deployment-model) of how rings and feature flags can be used in release methods. More [details on them being used in practice](https://opensource.com/article/18/7/does-progressive-exposure-really-come-cost)
+* **2018-08-24 -- C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
+
 
 
 
