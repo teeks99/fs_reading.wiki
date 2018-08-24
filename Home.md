@@ -6,8 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-08-24 -- C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
-
+* **TypeScript** - [What is TypeScript? Pros and Cons](https://medium.com/@BuildMySite1/what-is-typescript-pros-and-cons-8dc5cdc3e78d) covers some of the basics of the language and its differences from JavaScript.
 
 
 
