@@ -5,6 +5,7 @@
 * **Learn how programming languages work** - [By making a new toy language](https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df)
 * **TypeScript** - [What is TypeScript? Pros and Cons](https://medium.com/@BuildMySite1/what-is-typescript-pros-and-cons-8dc5cdc3e78d) covers some of the basics of the language and its differences from JavaScript.
 * **NVidia CUDA and GPGPU (General Purpose GPU) computing** - An [overview of CUDA architecture](http://cuda.ce.rit.edu/cuda_overview/cuda_overview.htm) and an [example of using it in code](https://devblogs.nvidia.com/even-easier-introduction-cuda/)
+* **Stop using URLs as XML Namespaces** - An exploration into XML namespaces and whether the convention of using a URL is actually a good idea. [link](http://www.xml.com/pub/a/2005/04/13/namespace-uris.html)
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](http://search.safaribooksonline.com/9781941222423)
