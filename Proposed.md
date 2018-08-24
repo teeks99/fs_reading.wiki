@@ -3,7 +3,6 @@
 * **Multi-Process Architecture** - [Chrome's Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
 * **Building Chrome with Clang** - Google is [now using the Clang compiler](http://blog.llvm.org/2018/03/clang-is-now-used-to-build-chrome-for.html) to build its Chrome web browser for windows. They have improved Clang and its interoperability with Visual Studio, msvcrt, etc where it can be a usable replacement for msvc.
 * **Learn how programming languages work** - [By making a new toy language](https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df)
-* **TypeScript** - [What is TypeScript? Pros and Cons](https://medium.com/@BuildMySite1/what-is-typescript-pros-and-cons-8dc5cdc3e78d) covers some of the basics of the language and its differences from JavaScript.
 * **NVidia CUDA and GPGPU (General Purpose GPU) computing** - An [overview of CUDA architecture](http://cuda.ce.rit.edu/cuda_overview/cuda_overview.htm) and an [example of using it in code](https://devblogs.nvidia.com/even-easier-introduction-cuda/)
 * **Stop using URLs as XML Namespaces** - An exploration into XML namespaces and whether the convention of using a URL is actually a good idea. [link](http://www.xml.com/pub/a/2005/04/13/namespace-uris.html)
 * **C++ Core Guidelines** - Very long document being compiled by the C++ comittee which is mean to explain guidlines on how they intend for you to use the language. [link](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
