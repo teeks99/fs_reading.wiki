@@ -88,6 +88,7 @@
 * **2018-08-10 -- [Is TDD Dead? Really?](https://medium.com/@ZombieCodeKill/is-tdd-dead-really-2737536d8079)** -  An article discussing the practical implications of test-driven development and whether or not it's fair to describe TDD as being "dead" _(hint)_.
 * **2018-08-17 -- Releasing software with rings and feature flags** - [Overview](https://opensource.com/article/18/2/feature-flags-ring-deployment-model) of how rings and feature flags can be used in release methods. More [details on them being used in practice](https://opensource.com/article/18/7/does-progressive-exposure-really-come-cost)
 * **2018-08-24 -- C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
+* **2018-08-31 -- TypeScript** - What is TypeScript? Pros and Cons covers some of the basics of the language and its differences from JavaScript.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](http://search.safaribooksonline.com/book/software-engineering-and-development/0131177052)
