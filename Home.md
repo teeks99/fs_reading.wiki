@@ -6,9 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **TypeScript** - [What is TypeScript? Pros and Cons](https://medium.com/@BuildMySite1/what-is-typescript-pros-and-cons-8dc5cdc3e78d) covers some of the basics of the language and its differences from JavaScript.
-
-
+* **Building Chrome with Clang** - Google is now using the Clang compiler to build its Chrome web browser for windows. They have improved Clang and its interoperability with Visual Studio, msvcrt, etc where it can be a usable replacement for msvc.
 
 ## Upcoming
 
