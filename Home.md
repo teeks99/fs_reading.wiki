@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-09-07 -- Building Chrome with Clang**  Google is [now using the Clang compiler](http://blog.llvm.org/2018/03/clang-is-now-used-to-build-chrome-for.html) to build its Chrome web browser for windows. They have improved Clang and its interoperability with Visual Studio, msvcrt, etc where it can be a usable replacement for msvc.
+* **2018-09-14 -- Good Names in Code**  [Chapter 2](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=/library/view/clean-code/9780136083238/chapter02.html) in the book Clean Code discusses how to choose good names for variables/functions/classes/etc.
 
 ## Upcoming
 
