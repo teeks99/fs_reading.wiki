@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-09-21 -- Good Functions in Code** - [Chapter 3](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=/library/view/clean-code/9780136083238/chapter03.html) in the book Clean Code discusses to make good functions.
+* **2018-09-21 -- Good Comments in Code** - [Chapter 4](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=/library/view/clean-code/9780136083238/chapter04.html) in the book Clean Code discusses to make good comments.
 
 ## Upcoming
 
