@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-09-21 -- Formatting Code** - [Chapter 5](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=/library/view/clean-code/9780136083238/chapter05.html) in the book Clean Code discusses how to format code.
+* **2018-10-12 - C++ Unit Tests with Boost (part 1-3)** - [Part 1](https://legalizeadulthood.wordpress.com/2009/07/04/c-unit-tests-with-boost-test-part-1/), [Part 2](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-2/), [Part 3](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-3/), [Part 4](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-4/), [Part 5](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-5/) 
 
 ## Upcoming
 
