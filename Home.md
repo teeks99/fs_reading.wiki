@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-10-12 - C++ Unit Tests with Boost (part 1-3)** - [Part 1](https://legalizeadulthood.wordpress.com/2009/07/04/c-unit-tests-with-boost-test-part-1/), [Part 2](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-2/), [Part 3](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-3/), [Part 4](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-4/), [Part 5](https://legalizeadulthood.wordpress.com/2009/07/05/c-unit-tests-with-boost-test-part-5/) 
+* **2018-10-19 -- NVidia CUDA and GPGPU (General Purpose GPU) computing** - An [overview of CUDA architecture](http://cuda.ce.rit.edu/cuda_overview/cuda_overview.htm) and an [example of using it in code](https://devblogs.nvidia.com/even-easier-introduction-cuda/)
 
 ## Upcoming
 
