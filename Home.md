@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-10-19 -- NVidia CUDA and GPGPU (General Purpose GPU) computing** - An [overview of CUDA architecture](http://cuda.ce.rit.edu/cuda_overview/cuda_overview.htm) and an [example of using it in code](https://devblogs.nvidia.com/even-easier-introduction-cuda/)
+* **Hacking via embedded chips** - How China [hacked big companies](https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies) with chips in the supply chain. [Bonus details](https://www.bloomberg.com/news/articles/2018-10-09/new-evidence-of-hacked-supermicro-hardware-found-in-u-s-telecom).
 
 ## Upcoming
 
