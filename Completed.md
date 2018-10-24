@@ -90,6 +90,7 @@
 * **2018-08-24 -- C++ can never replace C** - Eric S. Raymond [thinks](http://esr.ibiblio.org/?p=7724) Go is the answer.
 * **2018-08-31 -- TypeScript** - [What is TypeScript? Pros and Cons](https://medium.com/@BuildMySite1/what-is-typescript-pros-and-cons-8dc5cdc3e78d) covers some of the basics of the language and its differences from JavaScript.
 * **2018-09-07 -- Building Chrome with Clang** - Google is [now using the Clang compiler](http://blog.llvm.org/2018/03/clang-is-now-used-to-build-chrome-for.html) to build its Chrome web browser for windows. They have improved Clang and its interoperability with Visual Studio, msvcrt, etc where it can be a usable replacement for msvc.
+* **2018-10-19 -- NVidia CUDA and GPGPU (General Purpose GPU) computing** - An [overview of CUDA architecture](http://cuda.ce.rit.edu/cuda_overview/cuda_overview.htm) and an [example of using it in code](https://devblogs.nvidia.com/even-easier-introduction-cuda/)
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/working-effectively-with/0131177052/)
