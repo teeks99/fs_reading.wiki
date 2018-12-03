@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-11-16 -- C++ Core Guidelines** - Very long document being compiled by the C++ comittee which is meant to explain guidlines on how they intend for you to use the language. [link](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) (Sections "Introduction" and "Philosophy").
+* **2018-12-07 -- Software is Garbage** - A blog post about [disenchantment](http://tonsky.me/blog/disenchantment/) over the state of software development being so bad/slow/inefficient.
 
 ## Upcoming
 
