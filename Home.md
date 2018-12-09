@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2018-12-07 -- Software is Garbage** - A blog post about [disenchantment](http://tonsky.me/blog/disenchantment/) over the state of software development being so bad/slow/inefficient.
+* **2018-12-14 -- YAML** - Two articles on YAML [Overview](http://www.kuro5hin.org/story/2004/10/29/14225/062) and [Syntax](https://learnxinyminutes.com/docs/yaml/). YAML is a file format similar to JSON (actually a superset of it) that is a bit more human-readable.
 
 ## Upcoming
 
