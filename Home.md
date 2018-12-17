@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **Docker Overview** - An [overview](https://medium.freecodecamp.org/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b) of docker, what it does, and how it is different from virtual machines.
+* **2018-12-21 -- Docker Overview** - An [overview](https://medium.freecodecamp.org/a-beginner-friendly-introduction-to-containers-vms-and-docker-79a9e3e119b) of docker, what it does, and how it is different from virtual machines.
 
 ## Upcoming
 
