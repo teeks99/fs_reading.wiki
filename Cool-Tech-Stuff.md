@@ -11,8 +11,8 @@ _A page of fun / cool related tech things that us FS members might enjoy!_
 
 # Podcasts
 * [Security Now](https://twit.tv/shows/security-now)
-_1. [FLOSS Weekly](https://twit.tv/shows/floss-weekly)_
-__1.1 [FLOSS Weekly - Episode 477 - Rust](https://twit.tv/shows/floss-weekly/episodes/477?autostart=false)__
+1. [FLOSS Weekly](https://twit.tv/shows/floss-weekly)
+ * 1.1 [FLOSS Weekly - Episode 477 - Rust](https://twit.tv/shows/floss-weekly/episodes/477?autostart=false)
 
 ---
 # Selected Cartoons
