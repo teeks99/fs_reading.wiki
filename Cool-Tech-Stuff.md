@@ -13,11 +13,6 @@ _A page of fun / cool related tech things that us FS members might enjoy!_
 * [Security Now](https://twit.tv/shows/security-now)
 * [FLOSS Weekly](https://twit.tv/shows/floss-weekly)
    * [FLOSS Weekly - Episode 477 - Rust](https://twit.tv/shows/floss-weekly/episodes/477?autostart=false)
-
- 1. List item  
-  1.1 List item
- 2. List item
-
 ---
 # Selected Cartoons
 
