@@ -96,6 +96,7 @@
 * **2018-12-07 -- Software is Garbage** - A blog post about [disenchantment](http://tonsky.me/blog/disenchantment/) over the state of software development being so bad/slow/inefficient.
 * **2019-01-25 -- New Computing Architectures** - [Time to find new ways to do computing](https://spectrum.ieee.org/view-from-the-valley/computing/hardware/david-patterson-says-its-time-for-new-computer-architectures-and-software-languages) and [some of the contenders](https://www.engineering.com/Hardware/ArticleID/16753/The-Great-Debate-of-AI-Architecture.aspx)
 * **2019-02-01 -- Tensor Processing Units** - [In depth architecture](https://www.nextplatform.com/2017/04/05/first-depth-look-googles-tpu-architecture/) of how TPUs work.
+* **2019-02-22 -- C++ 17 Parallel Algorithm Performance** - [A look](https://www.bfilipek.com/2018/11/parallel-alg-perf.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+CodeAndGraphics+(Code+And+Graphics)&m=1) at the performance of the new parallel algorithms in C++ 17.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/working-effectively-with/0131177052/)
