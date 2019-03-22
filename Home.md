@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2019-03-01 -- Continuous Integration with Python** - [Development, testing, automation, and continuous integration](https://realpython.com/python-continuous-integration/) with specific, concrete examples.
+* **Technical Debt** Article from the [Coding Horror blog](https://blog.codinghorror.com/paying-down-your-technical-debt/) and links to two articles it references from [Martin Fowler](http://martinfowler.com/bliki/TechnicalDebt.html) and [Steve McConnell](https://web.archive.org/web/20080119115611/http:/blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx). Extra Credit [A Taxonomy of Tech Debt](https://engineering.riotgames.com/news/taxonomy-tech-debt).
 
 ## Upcoming
 
