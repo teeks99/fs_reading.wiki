@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **Technical Debt** Article from the [Coding Horror blog](https://blog.codinghorror.com/paying-down-your-technical-debt/) and links to two articles it references from [Martin Fowler](http://martinfowler.com/bliki/TechnicalDebt.html) and [Steve McConnell](https://web.archive.org/web/20080119115611/http:/blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx). Extra Credit [A Taxonomy of Tech Debt](https://engineering.riotgames.com/news/taxonomy-tech-debt).
+* **2019-08-16 -- 2019 Stack Overflow Developer Survey** - [Details](https://insights.stackoverflow.com/survey/2019) of what developers are working on, working with, and thinking about.
 
 ## Upcoming
 
