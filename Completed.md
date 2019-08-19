@@ -98,6 +98,7 @@
 * **2019-02-01 -- Tensor Processing Units** - [In depth architecture](https://www.nextplatform.com/2017/04/05/first-depth-look-googles-tpu-architecture/) of how TPUs work.
 * **2019-02-22 -- C++ 17 Parallel Algorithm Performance** - [A look](https://www.bfilipek.com/2018/11/parallel-alg-perf.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+CodeAndGraphics+(Code+And+Graphics)&m=1) at the performance of the new parallel algorithms in C++ 17.
 * **2019-03-15 -- Continuous Integration with Python** - [Development, testing, automation, and continuous integration](https://realpython.com/python-continuous-integration/) with specific, concrete examples.
+* **2019-08-16 -- 2019 Stack Overflow Developer Survey** - [Details](https://insights.stackoverflow.com/survey/2019) of what developers are working on, working with, and thinking about.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/working-effectively-with/0131177052/)
