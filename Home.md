@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2019-08-16 -- 2019 Stack Overflow Developer Survey** - [Details](https://insights.stackoverflow.com/survey/2019) of what developers are working on, working with, and thinking about.
+* **2019-08-23 -- Blockchains** How does Bitcoin's [blockchain](https://medium.com/@micheledaliessi/how-does-the-blockchain-work-98c8cd01d2ae#.fxglq5fgb) work?
 
 ## Upcoming
 
