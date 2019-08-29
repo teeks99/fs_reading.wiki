@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2019-08-23 -- Blockchains** How does Bitcoin's [blockchain](https://medium.com/@micheledaliessi/how-does-the-blockchain-work-98c8cd01d2ae#.fxglq5fgb) work?
+* **2019-09-20 -- Blockchain Uses** Other [uses](https://blockgeeks.com/guides/blockchain-applications/#17_Uses_of_Blockchain_Applications_That_Are_Transforming_Society) for blockchains besides currency.
 
 ## Upcoming
 
