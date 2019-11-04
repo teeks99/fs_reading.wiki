@@ -4,10 +4,9 @@
 * **Learn how programming languages work** - [By making a new toy language](https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df)
 * **Using dynamic in C# to do runtime member lookup** - This is blog post from MSDN which uses the example of parsing an XML document by creating a class based on the .NET DynamicObject. [link](https://blogs.msdn.microsoft.com/mcsuksoldev/2010/02/04/dynamic-xml-reader-with-c-and-net-4-0/)
 * **Inter-Planetary File System (IPFS)** - A peer-to-peer [technology](https://hackernoon.com/a-beginners-guide-to-ipfs-20673fedd3f) that could replace client-server http with a distributed protocol.
-* **Machine Learning** - In a [comic](https://cloud.google.com/products/ai/ml-comic-1/) form, from google.
 * **Additional Python Libraries** - [Seven](https://opensource.com/article/19/9/pypi-guide) great libraries from outside the standard library. 
 * **Modern C++ Won't Save Us** - Is [using C++ correctly](https://alexgaynor.net/2019/apr/21/modern-c++-wont-save-us/) enough to make it a safe language?
-
+* **Software Estimation** - [Estimating dates in software development is hard](https://littleblah.com/post/2019-08-31-perils-of-date-estimations/)
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/modern-c-programming/9781941222423/)
 * Programming Pearls
