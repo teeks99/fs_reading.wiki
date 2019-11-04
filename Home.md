@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2019-09-20 -- Blockchain Uses** Other [uses](https://blockgeeks.com/guides/blockchain-applications/#17_Uses_of_Blockchain_Applications_That_Are_Transforming_Society) for blockchains besides currency.
+* **2019-11-15 - Machine Learning** - In a [comic](https://cloud.google.com/products/ai/ml-comic-1/) form, from google.
 
 ## Upcoming
 
