@@ -100,6 +100,7 @@
 * **2019-03-15 -- Continuous Integration with Python** - [Development, testing, automation, and continuous integration](https://realpython.com/python-continuous-integration/) with specific, concrete examples.
 * **2019-08-16 -- 2019 Stack Overflow Developer Survey** - [Details](https://insights.stackoverflow.com/survey/2019) of what developers are working on, working with, and thinking about.
 * **2019-10-25 -- Blockchain Uses** Other [uses](https://blockgeeks.com/guides/blockchain-applications/#17_Uses_of_Blockchain_Applications_That_Are_Transforming_Society) for blockchains besides currency.
+* **2019-11-15 - Machine Learning** - In a [comic](https://cloud.google.com/products/ai/ml-comic-1/) form, from google.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/working-effectively-with/0131177052/)
