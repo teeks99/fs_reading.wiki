@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2019-11-15 - Machine Learning** - In a [comic](https://cloud.google.com/products/ai/ml-comic-1/) form, from google.
+* **2019-11-22 -- Software Corralation Failure** - [Why a self driving Uber killed a pedestrian](https://arstechnica.com/cars/2019/11/how-terrible-software-design-decisions-led-to-ubers-deadly-2018-crash/)
 
 ## Upcoming
 
