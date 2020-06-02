@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2019-11-22 -- Software Corralation Failure** - [Why a self driving Uber killed a pedestrian](https://arstechnica.com/cars/2019/11/how-terrible-software-design-decisions-led-to-ubers-deadly-2018-crash/)
+* **2020-06-05 -- Artificial Intelligence and 5G** - [Why is 5G Relevant to the Field of AI?](https://towardsdatascience.com/artificial-intelligence-and-5g-d59de7dfd213)
 
 ## Upcoming
 
