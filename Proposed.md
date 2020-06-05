@@ -3,7 +3,6 @@
 * **Multi-Process Architecture** - [Chrome's Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
 * **Learn how programming languages work** - [By making a new toy language](https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df)
 * **Using dynamic in C# to do runtime member lookup** - This is blog post from MSDN which uses the example of parsing an XML document by creating a class based on the .NET DynamicObject. [link](https://blogs.msdn.microsoft.com/mcsuksoldev/2010/02/04/dynamic-xml-reader-with-c-and-net-4-0/)
-* **Inter-Planetary File System (IPFS)** - A peer-to-peer [technology](https://hackernoon.com/a-beginners-guide-to-ipfs-20673fedd3f) that could replace client-server http with a distributed protocol.
 * **Additional Python Libraries** - [Seven](https://opensource.com/article/19/9/pypi-guide) great libraries from outside the standard library. 
 * **Modern C++ Won't Save Us** - Is [using C++ correctly](https://alexgaynor.net/2019/apr/21/modern-c++-wont-save-us/) enough to make it a safe language?
 * **Software Estimation** - [Estimating dates in software development is hard](https://littleblah.com/post/2019-08-31-perils-of-date-estimations/)
