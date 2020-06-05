@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-06-05 -- Artificial Intelligence and 5G** - [Why is 5G Relevant to the Field of AI?](https://towardsdatascience.com/artificial-intelligence-and-5g-d59de7dfd213)
+* **Inter-Planetary File System (IPFS)** - A peer-to-peer [technology](https://hackernoon.com/a-beginners-guide-to-ipfs-20673fedd3f) that could replace client-server http with a distributed protocol.
 
 ## Upcoming
 
