@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **Inter-Planetary File System (IPFS)** - A peer-to-peer [technology](https://hackernoon.com/a-beginners-guide-to-ipfs-20673fedd3f) that could replace client-server http with a distributed protocol.
+* **2020-06-12 -- Inter-Planetary File System (IPFS)** - A peer-to-peer [technology](https://hackernoon.com/a-beginners-guide-to-ipfs-20673fedd3f) that could replace client-server http with a distributed protocol.
 
 ## Upcoming
 
