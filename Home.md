@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-06-12 -- Inter-Planetary File System (IPFS)** - A peer-to-peer [technology](https://hackernoon.com/a-beginners-guide-to-ipfs-20673fedd3f) that could replace client-server http with a distributed protocol.
+* **2020-06-19 -- Software Estimation** - [Estimating dates in software development is hard](https://littleblah.com/post/2019-08-31-perils-of-date-estimations/)
 
 ## Upcoming
 
