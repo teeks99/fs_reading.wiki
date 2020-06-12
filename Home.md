@@ -16,6 +16,6 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 [[Completed]] books and articles
 
-New to the group, see some of our favorites in [[Get Onboard]].
+New to the group, see some of our favorites in [[Get-Onboard]].
 
-Other [[Cool Tech Stuff]]
+Other [[Cool-Tech-Stuff]]
