@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-06-19 -- Software Estimation** - [Estimating dates in software development is hard](https://littleblah.com/post/2019-08-31-perils-of-date-estimations/)
+* **2020-06-26 -- Modern C++ Won't Save Us** - Is [using C++ correctly](https://alexgaynor.net/2019/apr/21/modern-c++-wont-save-us/) enough to make it a safe language?
 
 ## Upcoming
 
