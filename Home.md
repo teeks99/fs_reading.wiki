@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-06-26 -- Modern C++ Won't Save Us** - Is [using C++ correctly](https://alexgaynor.net/2019/apr/21/modern-c++-wont-save-us/) enough to make it a safe language?
+* **2020-07-10 -- AI Helping Developers** - Two articles: [High level trends](https://www2.deloitte.com/us/en/insights/focus/signals-for-strategists/ai-assisted-software-development.html) that help development, and a low level example of [AI bug detection](https://www.techrepublic.com/article/machine-learning-tool-trains-on-old-code-to-spot-bugs-in-new-code/).
 
 ## Upcoming
 
