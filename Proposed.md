@@ -6,6 +6,7 @@
 * **Additional Python Libraries** - [Seven](https://opensource.com/article/19/9/pypi-guide) great libraries from outside the standard library. 
 * **Buffer Overflow Attacks** - A [detailed walkthrough](https://www.coengoedegebure.com/buffer-overflow-attacks-explained/) of what happens in a buffer overflow and how it can be exploited.
 * **Memory Safety** - A look through different ways that code can be exploited because of different [memory related bugs](https://hacks.mozilla.org/2019/01/fearless-security-memory-safety/)
+* **Fuzz Testing** - Testing security of software by [fuzz testing](https://www.f-secure.com/us-en/consulting/our-thinking/15-minute-guide-to-fuzzing) it. 
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/modern-c-programming/9781941222423/)
