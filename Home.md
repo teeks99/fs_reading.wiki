@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-07-10 -- AI Helping Developers** - Two articles: [High level trends](https://www2.deloitte.com/us/en/insights/focus/signals-for-strategists/ai-assisted-software-development.html) that help development, and a low level example of [AI bug detection](https://www.techrepublic.com/article/machine-learning-tool-trains-on-old-code-to-spot-bugs-in-new-code/).
+* **2020-07-17 -- Fuzzing** - Testing security of software by [fuzz testing](https://www.f-secure.com/us-en/consulting/our-thinking/15-minute-guide-to-fuzzing) it. 
 
 ## Upcoming
 
