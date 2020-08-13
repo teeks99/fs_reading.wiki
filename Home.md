@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-07-17 -- Fuzzing** - Testing security of software by [fuzz testing](https://www.f-secure.com/us-en/consulting/our-thinking/15-minute-guide-to-fuzzing) it. 
+* **2020-08-13 -- Fuzzing** - Testing security of software by [fuzz testing](https://www.f-secure.com/us-en/consulting/our-thinking/15-minute-guide-to-fuzzing) it. 
 
 ## Upcoming
 
