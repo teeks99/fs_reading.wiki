@@ -4,7 +4,6 @@
 * **Learn how programming languages work** - [By making a new toy language](https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df)
 * **Using dynamic in C# to do runtime member lookup** - This is blog post from MSDN which uses the example of parsing an XML document by creating a class based on the .NET DynamicObject. [link](https://blogs.msdn.microsoft.com/mcsuksoldev/2010/02/04/dynamic-xml-reader-with-c-and-net-4-0/)
 * **Additional Python Libraries** - [Seven](https://opensource.com/article/19/9/pypi-guide) great libraries from outside the standard library. 
-* **Buffer Overflow Attacks** - A [detailed walkthrough](https://www.coengoedegebure.com/buffer-overflow-attacks-explained/) of what happens in a buffer overflow and how it can be exploited.
 * **Memory Safety** - A look through different ways that code can be exploited because of different [memory related bugs](https://hacks.mozilla.org/2019/01/fearless-security-memory-safety/)
 
 # Books
