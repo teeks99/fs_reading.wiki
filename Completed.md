@@ -107,6 +107,7 @@
 * **2020-06-19 -- Software Estimation** - [Estimating dates in software development is hard](https://littleblah.com/post/2019-08-31-perils-of-date-estimations/)
 * **2020-06-26 -- Modern C++ Won't Save Us** - Is [using C++ correctly](https://alexgaynor.net/2019/apr/21/modern-c++-wont-save-us/) enough to make it a safe language?
 * **2020-07-10 -- AI Helping Developers** - Two articles: [High level trends](https://www2.deloitte.com/us/en/insights/focus/signals-for-strategists/ai-assisted-software-development.html) that help development, and a low level example of [AI bug detection](https://www.techrepublic.com/article/machine-learning-tool-trains-on-old-code-to-spot-bugs-in-new-code/).
+* **2020-08-13 -- Fuzzing** - Testing security of software by [fuzz testing](https://www.f-secure.com/us-en/consulting/our-thinking/15-minute-guide-to-fuzzing) it. 
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/working-effectively-with/0131177052/)
