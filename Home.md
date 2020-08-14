@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-08-13 -- Fuzzing** - Testing security of software by [fuzz testing](https://www.f-secure.com/us-en/consulting/our-thinking/15-minute-guide-to-fuzzing) it. 
+* **2020-08-21 -- Buffer Overflow Attacks** - A [detailed walkthrough](https://www.coengoedegebure.com/buffer-overflow-attacks-explained/) of what happens in a buffer overflow and how it can be exploited.
 
 ## Upcoming
 
