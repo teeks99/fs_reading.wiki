@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-08-21 -- Buffer Overflow Attacks** - A [detailed walkthrough](https://www.coengoedegebure.com/buffer-overflow-attacks-explained/) of what happens in a buffer overflow and how it can be exploited.
+* **Memory Safety** - A look through different ways that code can be exploited because of different [memory related bugs](https://hacks.mozilla.org/2019/01/fearless-security-memory-safety/)
 
 ## Upcoming
 
