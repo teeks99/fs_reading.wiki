@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **Memory Safety** - A look through different ways that code can be exploited because of different [memory related bugs](https://hacks.mozilla.org/2019/01/fearless-security-memory-safety/)
+* **2020-09-11 -- Memory Safety** - A look through different ways that code can be exploited because of different [memory related bugs](https://hacks.mozilla.org/2019/01/fearless-security-memory-safety/)
 
 ## Upcoming
 
