@@ -6,7 +6,7 @@
 * **Additional Python Libraries** - [Seven](https://opensource.com/article/19/9/pypi-guide) great libraries from outside the standard library. 
 * **React** - [Javascript Library](https://jaxenter.com/introduction-react-147054.html)
 * **Angular** - [Angular Homepage](https://angular.io/)
-* **Angular vs React** - [Comparison Article](https://www.sitepoint.com/react-vs-angular/) and another article with an [Additional Comparison with Vue](https://www.sitepoint.com/react-vs-angular/)
+* **Angular vs React** - [Comparison Article](https://www.sitepoint.com/react-vs-angular/) and another article with an [Additional Comparison with Vue](https://hackernoon.com/angular-vs-react-the-deal-breaker-7d76c04496bc)
 
 
 # Books
