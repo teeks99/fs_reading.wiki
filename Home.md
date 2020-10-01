@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-09-18 -- React** - [Javascript Library](https://jaxenter.com/introduction-react-147054.html)
+* **2020-10-02 -- Angular vs React** - [Comparison Article](https://www.sitepoint.com/react-vs-angular/) and another article with an [Additional Comparison with Vue](https://hackernoon.com/angular-vs-react-the-deal-breaker-7d76c04496bc)
 
 ## Upcoming
 
