@@ -5,6 +5,7 @@
 * **Using dynamic in C# to do runtime member lookup** - This is blog post from MSDN which uses the example of parsing an XML document by creating a class based on the .NET DynamicObject. [link](https://blogs.msdn.microsoft.com/mcsuksoldev/2010/02/04/dynamic-xml-reader-with-c-and-net-4-0/)
 * **Additional Python Libraries** - [Seven](https://opensource.com/article/19/9/pypi-guide) great libraries from outside the standard library. 
 * **Angular** - [Angular Homepage](https://angular.io/)
+* **Rasterization vs. Ray-Tracing** - [NVIDIA](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/) quick explanation with [TechSpot](https://www.techspot.com/article/1888-how-to-3d-rendering-rasterization-ray-tracing/) going into a more detailed overview
 
 
 # Books
