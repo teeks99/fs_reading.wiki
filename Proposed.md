@@ -7,6 +7,7 @@
 * **Angular** - [Angular Homepage](https://angular.io/)
 * **Rasterization vs. Ray-Tracing** - [NVIDIA](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/) quick explanation with [TechSpot](https://www.techspot.com/article/1888-how-to-3d-rendering-rasterization-ray-tracing/) going into a more detailed overview
 * **Julia Programming Language** - The [unreasonable effectiveness of the julia programming language](https://arstechnica.com/science/2020/10/the-unreasonable-effectiveness-of-the-julia-programming-language/)
+* **Realtime Operating Systems** - A [look](https://arstechnica.com/features/2020/10/the-space-operating-systems-booting-up-where-no-one-has-gone-before/) at what makes realtime OSes tick.
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/modern-c-programming/9781941222423/)
