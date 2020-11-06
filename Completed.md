@@ -111,6 +111,7 @@
 * **2020-08-28 -- Buffer Overflow Attacks** - A [detailed walkthrough](https://www.coengoedegebure.com/buffer-overflow-attacks-explained/) of what happens in a buffer overflow and how it can be exploited.
 * **2020-09-11 -- Memory Safety** - A look through different ways that code can be exploited because of different [memory related bugs](https://hacks.mozilla.org/2019/01/fearless-security-memory-safety/)
 * **2020-09-18 -- React** - [Javascript Library](https://jaxenter.com/introduction-react-147054.html)
+* **2020-10-02 -- Angular vs React** - [Comparison Article](https://www.sitepoint.com/react-vs-angular/) and another article with an [Additional Comparison with Vue](https://hackernoon.com/angular-vs-react-the-deal-breaker-7d76c04496bc)
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/working-effectively-with/0131177052/)
