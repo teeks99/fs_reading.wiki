@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-10-02 -- Angular vs React** - [Comparison Article](https://www.sitepoint.com/react-vs-angular/) and another article with an [Additional Comparison with Vue](https://hackernoon.com/angular-vs-react-the-deal-breaker-7d76c04496bc)
+* **Realtime Operating Systems** - A [look](https://arstechnica.com/features/2020/10/the-space-operating-systems-booting-up-where-no-one-has-gone-before/) at what makes realtime OSes tick.
 
 ## Upcoming
 
