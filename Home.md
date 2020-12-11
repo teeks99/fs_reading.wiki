@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-11-20 -- Realtime Operating Systems** - A [look](https://arstechnica.com/features/2020/10/the-space-operating-systems-booting-up-where-no-one-has-gone-before/) at what makes realtime OSes tick.
+* **2020-12-18 -- Learn how programming languages work** - [By making a new toy language](https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df)
 
 ## Upcoming
 
