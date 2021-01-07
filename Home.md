@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2020-12-18 -- Learn how programming languages work** - [By making a new toy language](https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df)
+* **2021-01-07 -- Learn how programming languages work** - [By making a new toy language](https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df)
 
 ## Upcoming
 
