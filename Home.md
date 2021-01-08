@@ -5,8 +5,7 @@ This is the page for the FS Reading Group to collaborate on what we're doing.
 Anyone in FS is free to edit the site, unfortunately you need to create an account. Once you have it, e-mail Tom Kent and he'll add you as a user that can make edits.
 
 ## Current
-
-* **2021-01-07 -- Learn how programming languages work** - [By making a new toy language](https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df)
+* **Julia Programming Language** - The [unreasonable effectiveness of the julia programming language](https://arstechnica.com/science/2020/10/the-unreasonable-effectiveness-of-the-julia-programming-language/)
 
 ## Upcoming
 
