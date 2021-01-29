@@ -5,7 +5,7 @@ This is the page for the FS Reading Group to collaborate on what we're doing.
 Anyone in FS is free to edit the site, unfortunately you need to create an account. Once you have it, e-mail Tom Kent and he'll add you as a user that can make edits.
 
 ## Current
-* **Julia Programming Language** - The [unreasonable effectiveness of the julia programming language](https://arstechnica.com/science/2020/10/the-unreasonable-effectiveness-of-the-julia-programming-language/)
+* **How does a microprocessor work** - [Friendly, but in-depth explanation](https://medium.com/swlh/how-does-a-microprocessor-work-e06d196efd8f) of what happens under the covers of a CPU.
 
 ## Upcoming
 
