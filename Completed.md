@@ -115,6 +115,7 @@
 * **2020-11-20 -- Realtime Operating Systems** - A [look](https://arstechnica.com/features/2020/10/the-space-operating-systems-booting-up-where-no-one-has-gone-before/) at what makes realtime OSes tick.
 * **2021-01-07 -- Learn how programming languages work** - [By making a new toy language](https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df)
 * **2021-01-29 -- Julia Programming Language** - The [unreasonable effectiveness of the julia programming language](https://arstechnica.com/science/2020/10/the-unreasonable-effectiveness-of-the-julia-programming-language/)
+* **2021-02-26 -- How does a microprocessor work** - [Friendly, but in-depth explanation](https://medium.com/swlh/how-does-a-microprocessor-work-e06d196efd8f) of what happens under the covers of a CPU.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/working-effectively-with/0131177052/)
