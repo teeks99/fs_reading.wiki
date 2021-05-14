@@ -5,7 +5,8 @@ This is the page for the FS Reading Group to collaborate on what we're doing.
 Anyone in FS is free to edit the site, unfortunately you need to create an account. Once you have it, e-mail Tom Kent and he'll add you as a user that can make edits.
 
 ## Current
-* **Multi-Process Architecture** - [Chrome's Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
+
+* **Philosophy of 'What is Object Oriented'** - [Go is More Object-Oriented than Java](https://medium.com/star-gazers/go-is-more-object-oriented-than-java-6d49e9015dec)
 
 ## Upcoming
 
