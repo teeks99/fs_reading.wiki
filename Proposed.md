@@ -5,6 +5,7 @@
 * **Angular** - [Angular Homepage](https://angular.io/)
 * **Kubernetes** - [An Introduction to Kubernetes](https://www.jeremyjordan.me/kubernetes/)
 * **GitHub Actions** - Automating CI/CD on Github with [An Introduction to GitHub Actions](https://gabrieltanner.org/blog/an-introduction-to-github-actions)
+* **AI Programming Assistants Are Coming** - First [GitHub Copilot](https://copilot.github.com/) that [works in your editor to complete code](https://thenewstack.io/github-copilot-a-powerful-controversial-autocomplete-for-developers/). Then [OpenAI Codex](https://openai.com/blog/openai-codex/) that can build programs from [natural language inputs](https://www.wired.com/story/plaintext-open-ai-codex/).
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/modern-c-programming/9781941222423/)
