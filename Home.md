@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **Philosophy of 'What is Object Oriented'** - [Go is More Object-Oriented than Java](https://medium.com/star-gazers/go-is-more-object-oriented-than-java-6d49e9015dec)
+* **2021-09-10 -- Philosophy of 'What is Object Oriented'** - [Go is More Object-Oriented than Java](https://medium.com/star-gazers/go-is-more-object-oriented-than-java-6d49e9015dec)
 
 ## Upcoming
 
