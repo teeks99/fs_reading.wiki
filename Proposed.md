@@ -3,7 +3,6 @@
 * **Using dynamic in C# to do runtime member lookup** - This is blog post from MSDN which uses the example of parsing an XML document by creating a class based on the .NET DynamicObject. [link](https://blogs.msdn.microsoft.com/mcsuksoldev/2010/02/04/dynamic-xml-reader-with-c-and-net-4-0/)
 * **Additional Python Libraries** - [Seven](https://opensource.com/article/19/9/pypi-guide) great libraries from outside the standard library. 
 * **Angular** - [Angular Homepage](https://angular.io/)
-* **Kubernetes** - [An Introduction to Kubernetes](https://www.jeremyjordan.me/kubernetes/)
 * **GitHub Actions** - Automating CI/CD on Github with [An Introduction to GitHub Actions](https://gabrieltanner.org/blog/an-introduction-to-github-actions)
 * **AI Programming Assistants Are Coming** - First [GitHub Copilot](https://copilot.github.com/) that [works in your editor to complete code](https://thenewstack.io/github-copilot-a-powerful-controversial-autocomplete-for-developers/). Then [OpenAI Codex](https://openai.com/blog/openai-codex/) that can build programs from [natural language inputs](https://www.wired.com/story/plaintext-open-ai-codex/).
 
