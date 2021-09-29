@@ -119,6 +119,7 @@
 * **2021-04-09 -- Rasterization vs. Ray-Tracing** - [NVIDIA](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/) quick explanation with [TechSpot](https://www.techspot.com/article/1888-how-to-3d-rendering-rasterization-ray-tracing/) going into a more detailed overview
 * **2021-05-14 -- Multi-Process Architecture** - [Chrome's Multi-Process Architecture](http://www.chromium.org/developers/design-documents/multi-process-architecture)
 * **2021-09-10 -- Philosophy of 'What is Object Oriented'** - [Go is More Object-Oriented than Java](https://medium.com/star-gazers/go-is-more-object-oriented-than-java-6d49e9015dec)
+* **2021-09-17 -- Kubernetes** - [An Introduction to Kubernetes](https://www.jeremyjordan.me/kubernetes/)
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/working-effectively-with/0131177052/)
