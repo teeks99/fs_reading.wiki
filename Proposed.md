@@ -1,7 +1,6 @@
 # Articles
 * **Ember.js** - What is [Ember](https://guides.emberjs.com/v2.13.0/)?
 * **Using dynamic in C# to do runtime member lookup** - This is blog post from MSDN which uses the example of parsing an XML document by creating a class based on the .NET DynamicObject. [link](https://blogs.msdn.microsoft.com/mcsuksoldev/2010/02/04/dynamic-xml-reader-with-c-and-net-4-0/)
-* **Additional Python Libraries** - [Seven](https://opensource.com/article/19/9/pypi-guide) great libraries from outside the standard library. 
 * **Angular** - [Angular Homepage](https://angular.io/)
 * **GitHub Actions** - Automating CI/CD on Github with [An Introduction to GitHub Actions](https://gabrieltanner.org/blog/an-introduction-to-github-actions)
 
