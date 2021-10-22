@@ -121,6 +121,7 @@
 * **2021-09-10 -- Philosophy of 'What is Object Oriented'** - [Go is More Object-Oriented than Java](https://medium.com/star-gazers/go-is-more-object-oriented-than-java-6d49e9015dec)
 * **2021-09-17 -- Kubernetes** - [An Introduction to Kubernetes](https://www.jeremyjordan.me/kubernetes/)
 * **2021-10-01 -- AI Programming Assistants Are Coming** - First [GitHub Copilot](https://copilot.github.com/) that [works in your editor to complete code](https://thenewstack.io/github-copilot-a-powerful-controversial-autocomplete-for-developers/). Then [OpenAI Codex](https://openai.com/blog/openai-codex/) that can build programs from [natural language inputs](https://www.wired.com/story/plaintext-open-ai-codex/).
+* **2021-10-22 -- Additional Python Libraries** - [Seven](https://opensource.com/article/19/9/pypi-guide) great libraries from outside the standard library. 
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/working-effectively-with/0131177052/)
