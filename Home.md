@@ -6,10 +6,13 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2021-11-05 -- Using dynamic in C# to do runtime member lookup** - This is blog post from MSDN which uses the example of parsing an XML document by creating a class based on the .NET DynamicObject. [link](https://blogs.msdn.microsoft.com/mcsuksoldev/2010/02/04/dynamic-xml-reader-with-c-and-net-4-0/)
+* **2021-11-12 -- WSL** - [Intro](https://blog.oio.de/2020/09/30/wsl-2-the-new-windows-subsystem-for-linux/) to WSL2, [using it](https://code.visualstudio.com/docs/remote/wsl) for development in vscode, and a [comparison](https://ericzhng.github.io/eric-blogs/2019/07/25/comparison-cygwin-mingw-wsl/) with cygwin and mingw-w64.
 
 
 ## Upcoming
+
+* **WSLg** - Explanation of [Xorg vs Wayland](https://linuxiac.com/xorg-x11-wayland-linux-display-servers-and-protocols-explained/). Then more [details on the linux graphics stack](https://www.baeldung.com/linux/gui). Leading to the [implementation of WSLg](https://devblogs.microsoft.com/commandline/wslg-architecture/).
+
 
 
 ## Other
