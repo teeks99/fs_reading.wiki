@@ -6,12 +6,10 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2021-11-12 -- WSL** - [Intro](https://blog.oio.de/2020/09/30/wsl-2-the-new-windows-subsystem-for-linux/) to WSL2, [using it](https://code.visualstudio.com/docs/remote/wsl) for development in vscode, and a [comparison](https://ericzhng.github.io/eric-blogs/2019/07/25/comparison-cygwin-mingw-wsl/) with cygwin and mingw-w64.
-
+* **Trojan Source** - [Explained](https://www.bleepingcomputer.com/news/security/trojan-source-attack-method-can-hide-bugs-into-open-source-code/), [the official site](https://trojansource.codes/), [the full paper](https://trojansource.codes/trojan-source.pdf)
 
 ## Upcoming
 
-* **WSLg** - Explanation of [Xorg vs Wayland](https://linuxiac.com/xorg-x11-wayland-linux-display-servers-and-protocols-explained/). Then more [details on the linux graphics stack](https://www.baeldung.com/linux/gui). Leading to the [implementation of WSLg](https://devblogs.microsoft.com/commandline/wslg-architecture/).
 
 
 
