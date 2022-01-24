@@ -1,5 +1,5 @@
 # Articles
-
+* **The Future of Software Engineering** - Executive summary (p 17-23) of the report [Architecting the Future of Software Engineering](https://resources.sei.cmu.edu/asset_files/Book/2021_014_001_741195.pdf)
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/modern-c-programming/9781941222423/)
