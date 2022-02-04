@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **Modern C++ Development** - A [walkthrough](https://levelup.gitconnected.com/how-to-combine-c-cmake-googletest-circleci-docker-and-why-e02d76c060a3) of using C++, CMake, Test, CI, and Docker.
+* **2022-02-11 -- 2021 Stack Overflow Developer Survey** - [Details](https://insights.stackoverflow.com/survey/2021) of what developers are working on, working with, and thinking about.
 
 ## Upcoming
 
