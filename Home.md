@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2022-02-11 -- 2021 Stack Overflow Developer Survey** - [Details](https://insights.stackoverflow.com/survey/2021) of what developers are working on, working with, and thinking about.
+* * **2022-02-25 -- The Future of Software Engineering** - Executive summary (p 17-23) of the report [Architecting the Future of Software Engineering](https://resources.sei.cmu.edu/asset_files/Book/2021_014_001_741195.pdf)
 
 ## Upcoming
 
