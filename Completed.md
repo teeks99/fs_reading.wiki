@@ -129,6 +129,7 @@
 * **2021-12-17 -- Trojan Source** - [Explained](https://www.bleepingcomputer.com/news/security/trojan-source-attack-method-can-hide-bugs-into-open-source-code/), [the official site](https://trojansource.codes/), [the full paper](https://trojansource.codes/trojan-source.pdf)
 * **2021-12-17 -- Log4shell exploit** - [Brand new exploit in log4j](https://nakedsecurity.sophos.com/2021/12/13/log4shell-explained-how-it-works-why-you-need-to-know-and-how-to-fix-it/) that is rocking the world.
 * **2022-01-28 -- Modern C++ Development** - A [walkthrough](https://levelup.gitconnected.com/how-to-combine-c-cmake-googletest-circleci-docker-and-why-e02d76c060a3) of using C++, CMake, Test, CI, and Docker.
+* **2022-02-11 -- 2021 Stack Overflow Developer Survey** - [Details](https://insights.stackoverflow.com/survey/2021) of what developers are working on, working with, and thinking about.
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/working-effectively-with/0131177052/)
