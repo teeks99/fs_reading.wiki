@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* * **2022-02-25 -- The Future of Software Engineering** - Executive summary (p 17-23) of the report [Architecting the Future of Software Engineering](https://resources.sei.cmu.edu/asset_files/Book/2021_014_001_741195.pdf)
+* **2022-04-29 -- Metamorphic Fuzzing of C++ Libraries** [article](https://multicore.doc.ic.ac.uk/publications/icst-22.html)
 
 ## Upcoming
 
