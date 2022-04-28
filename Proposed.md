@@ -1,5 +1,5 @@
 # Articles
-* [Metamorphic Fuzzing of C++ Libraries](https://multicore.doc.ic.ac.uk/publications/icst-22.html)
+
 * [DOD Tackling Software Development Challenges](https://www.nationaldefensemagazine.org/articles/2022/3/31/dod-tackling-software-development-challenges)
 
 # Books
