@@ -6,7 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2022-04-29 -- Metamorphic Fuzzing of C++ Libraries** [article](https://multicore.doc.ic.ac.uk/publications/icst-22.html)
+* **2022-05-06 -- DOD Software Procurement** - [DOD Tackling Software Development Challenges](https://www.nationaldefensemagazine.org/articles/2022/3/31/dod-tackling-software-development-challenges) and [An interview with an Air Force Secretary about Acquisition](https://www.wired.com/story/will-roper-air-force-interview/)
 
 ## Upcoming
 
