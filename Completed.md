@@ -131,6 +131,7 @@
 * **2022-01-28 -- Modern C++ Development** - A [walkthrough](https://levelup.gitconnected.com/how-to-combine-c-cmake-googletest-circleci-docker-and-why-e02d76c060a3) of using C++, CMake, Test, CI, and Docker.
 * **2022-02-11 -- 2021 Stack Overflow Developer Survey** - [Details](https://insights.stackoverflow.com/survey/2021) of what developers are working on, working with, and thinking about.
 * **2022-04-29 -- Metamorphic Fuzzing of C++ Libraries** - [article](https://multicore.doc.ic.ac.uk/publications/icst-22.html)
+* **2022-05-06 -- DOD Software Procurement** - [DOD Tackling Software Development Challenges](https://www.nationaldefensemagazine.org/articles/2022/3/31/dod-tackling-software-development-challenges) and [An interview with an Air Force Secretary about Acquisition](https://www.wired.com/story/will-roper-air-force-interview/)
 
 # Books
 * **Working Effectively With Legacy Code** - Feb 2015 to March 2016 - By: Michael Feathers Publisher: Prentice Hall Pub. Date: September 22, 2004 Print ISBN-10: 0-13-117705-2 Print ISBN-13: 978-0-13-117705-5 Pages in Print Edition: 456 [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/working-effectively-with/0131177052/)
