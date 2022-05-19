@@ -1,6 +1,5 @@
 # Articles
 
-* **How to make a README.md** - [Detailed Overview](https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/) and [Some pretty extras](https://silentlad.com/how-to-write-beautiful-and-meaningful-readme.md)
 * **RISC-V** - Three articles 1) [The Genius of RISC-V](https://erik-engheim.medium.com/the-genius-of-risc-v-microprocessors-b19d735abaa6), 2) [ARM, x86, and RISC-V Microprocessors Compared](https://erik-engheim.medium.com/arm-x86-and-risc-v-microprocessors-compared-92bf0d46fd52), 3) [What is Innovative about RISC-V](https://medium.com/swlh/what-is-innovative-about-risc-v-a821036a1568)
 * **Dependency Confusion** - [Dependency Confustion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies](https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610)
 
