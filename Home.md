@@ -6,7 +6,8 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2022-05-06 -- DOD Software Procurement** - [DOD Tackling Software Development Challenges](https://www.nationaldefensemagazine.org/articles/2022/3/31/dod-tackling-software-development-challenges) and [An interview with an Air Force Secretary about Acquisition](https://www.wired.com/story/will-roper-air-force-interview/)
+* **2022-05-19 -- How to make a README.md** - [Detailed Overview](https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/) and [Some pretty extras](https://silentlad.com/how-to-write-beautiful-and-meaningful-readme.md)
+
 
 ## Upcoming
 
