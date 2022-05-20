@@ -14,6 +14,7 @@
 * Peopleware (social side of software development)
 * Refactoring
 * The Rust Programming Language - [Second Edition](https://doc.rust-lang.org/book/second-edition/)
+* Software Engineering at Google - [O'Reilly Link](https://learning.oreilly.com/library/view/software-engineering-at/9781492082781/cover.html)
 
 # Topic Ideas
 * MapReduce/Hadoop
