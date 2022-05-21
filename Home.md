@@ -6,8 +6,7 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2022-05-19 -- How to make a README.md** - [Detailed Overview](https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/) and [Some pretty extras](https://silentlad.com/how-to-write-beautiful-and-meaningful-readme.md)
-
+* **2022-05-27 -- Software Engineering at Google** Chapter 1 + Look for additional interesting sections - [O'Reilly Link](https://learning.oreilly.com/library/view/software-engineering-at/9781492082781/cover.html)
 
 ## Upcoming
 
