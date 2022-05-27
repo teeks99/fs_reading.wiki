@@ -2,6 +2,7 @@
 
 * **RISC-V** - Three articles 1) [The Genius of RISC-V](https://erik-engheim.medium.com/the-genius-of-risc-v-microprocessors-b19d735abaa6), 2) [ARM, x86, and RISC-V Microprocessors Compared](https://erik-engheim.medium.com/arm-x86-and-risc-v-microprocessors-compared-92bf0d46fd52), 3) [What is Innovative about RISC-V](https://medium.com/swlh/what-is-innovative-about-risc-v-a821036a1568)
 * **Dependency Confusion** - [Dependency Confustion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies](https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610)
+* **The Modern Developer Stack** - [2022 Edition](https://betterprogramming.pub/the-modern-developer-stack-2022-edition-b5f515635c54)
 
 # Books
 * **Modern C++ Programming with Test-Driven Development** - By: Jeff Langr, 2013;  ISBN-13: 978-1-937785-48-2;  380 Pages;  [Safari Link](https://safarijv.auth0.com/authorize?client_id=UtNi1m1IRXgzYFIwZrhSxell9EDRaL2v&response_type=code&connection=Boeing-Prod&redirect_uri=https://www.safaribooksonline.com/complete/auth0-oauth2/&state=https://www.safaribooksonline.com/library/view/modern-c-programming/9781941222423/)
