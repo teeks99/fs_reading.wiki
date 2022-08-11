@@ -6,7 +6,11 @@ Anyone in FS is free to edit the site, unfortunately you need to create an accou
 
 ## Current
 
-* **2022-06-03 -- Software Engineering at Google** Chapter 1 + Look for additional interesting sections - [O'Reilly Link](https://learning.oreilly.com/library/view/software-engineering-at/9781492082781/cover.html) (Sign in with company e-mail and SSO via external portal)
+* **2022-08-12 -- Is Google's LaMDA AI Sentient?** 
+   *  [Initial Washington Post Article](https://www.washingtonpost.com/technology/2022/06/11/google-ai-lamda-blake-lemoine/)
+   *  [Researcher's Response](https://cajundiscordian.medium.com/what-is-lamda-and-what-does-it-want-688632134489)
+   *  [Researcher's Interview with LaMDA](https://cajundiscordian.medium.com/is-lamda-sentient-an-interview-ea64d916d917)
+   *  [Wired - Is this the most important issue in AI](https://www.wired.com/story/lamda-sentient-ai-bias-google-blake-lemoine/)
 
 ## Upcoming
 
