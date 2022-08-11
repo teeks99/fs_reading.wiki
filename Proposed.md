@@ -6,11 +6,6 @@
 * **Open Source Security** - From Google, [Know, Prevent, Fix: A framework for shifting the discussion around vulnerabilities in open source](https://security.googleblog.com/2021/02/know-prevent-fix-framework-for-shifting.html?m=1)
 * **Location Data Security** - [American Phone-Tracking Firm Demo’d Surveillance Powers by Spying on CIA and NSA](https://theintercept.com/2022/04/22/anomaly-six-phone-tracking-zignal-surveillance-cia-nsa/)
 * **Agile Today** - [Agile and the Long Crisis of Software](https://logicmag.io/clouds/agile-and-the-long-crisis-of-software/)
-* **Is Google's LaMDA AI Sentient?** 
-   *  [Initial Washington Post Article](https://www.washingtonpost.com/technology/2022/06/11/google-ai-lamda-blake-lemoine/)
-   *  [Researcher's Response](https://cajundiscordian.medium.com/what-is-lamda-and-what-does-it-want-688632134489)
-   *  [Researcher's Interview with LaMDA](https://cajundiscordian.medium.com/is-lamda-sentient-an-interview-ea64d916d917)
-   *  [Wired - Is this the most important issue in AI](https://www.wired.com/story/lamda-sentient-ai-bias-google-blake-lemoine/)
 * **Stack Overflow Developer Survey 2022** - [here](https://survey.stackoverflow.co/2022/)
 
 # Books
